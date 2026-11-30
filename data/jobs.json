@@ -1,45 +1,45 @@
 {
- "generatedAt": "2026-11-29T17:06:22.751Z",
+ "generatedAt": "2026-11-30T21:37:58.976Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3118,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 3305,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 414,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 413,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 201,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 199,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 105,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 50,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 126,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 130,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
@@ -47,31 +47,31 @@
    "label": "EU Careers",
    "ok": true,
    "count": 132,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 86,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 91,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 25,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 24,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 62,
-   "lastOkAt": "2026-11-29T17:06:22.751Z",
+   "count": 57,
+   "lastOkAt": "2026-11-30T21:37:58.976Z",
    "error": null
   }
  ],
@@ -402,6 +402,168 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
+   "id": "5f90eb60d200700f",
+   "ids": [
+    "5f90eb60d200700f"
+   ],
+   "title": "Materials Science AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 74,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/materials-science-ai-training-specialist?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "56b72cb64c2ababc",
+   "ids": [
+    "56b72cb64c2ababc"
+   ],
+   "title": "Nuclear Physics AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 74,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/nuclear-physics-ai-training-specialist?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "1c8fe9941b1b4a74",
+   "ids": [
+    "1c8fe9941b1b4a74"
+   ],
+   "title": "Radiochemistry/Nuclear Chemistry AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 74,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/radiochemistry-nuclear-chemistry-ai-training-specialist?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
    "id": "600f3884f752b0ea",
    "ids": [
     "600f3884f752b0ea"
@@ -588,6 +750,330 @@
     }
    ],
    "firstSeenAt": "2026-11-20T17:09:49.786Z"
+  },
+  {
+   "id": "0f3c70d1a2e06147",
+   "ids": [
+    "0f3c70d1a2e06147"
+   ],
+   "title": "Nuclear Engineering AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/nuclear-engineering-ai-training-specialist?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "0e96f6dbb781b242",
+   "ids": [
+    "0e96f6dbb781b242"
+   ],
+   "title": "C++ AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "b2840492f6543d3a",
+   "ids": [
+    "b2840492f6543d3a"
+   ],
+   "title": "AI Training Specialist - Python/Typescript Engineer",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "e19ba03edcafef3a",
+   "ids": [
+    "e19ba03edcafef3a"
+   ],
+   "title": "AI Training Specialist - JavaScript Focus",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-javascript-focus?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "be4f9f21d58d2b5d",
+   "ids": [
+    "be4f9f21d58d2b5d"
+   ],
+   "title": "AI Training Specialist - STEM Focus",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-stem-focus?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "4755195c25f731ab",
+   "ids": [
+    "4755195c25f731ab"
+   ],
+   "title": "JavaScript AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/javascript-ai-training-specialist?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
    "id": "8c17287a879011e8",
@@ -954,6 +1440,122 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
+   "id": "7c8c75ce7e244d0f",
+   "ids": [
+    "7c8c75ce7e244d0f"
+   ],
+   "title": "AI Training Specialist - Analytical Chemistry Expert",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 69,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 15,
+    "level": 5,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-analytical-chemistry-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "4ea3ba7224a81829",
+   "ids": [
+    "4ea3ba7224a81829"
+   ],
+   "title": "AI Training Specialist - Drug Discovery Expert",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 69,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 15,
+    "level": 5,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-drug-discovery-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
    "id": "6a6b3fe0970eba5b",
    "ids": [
     "6a6b3fe0970eba5b"
@@ -1082,6 +1684,288 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "d658a77dbb179a10",
+   "ids": [
+    "d658a77dbb179a10"
+   ],
+   "title": "SVETOVALNI DELAVEC - M/Ž",
+   "company": "VRTEC OTONA ŽUPANČIČA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-08",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511189/#/pdm/3511189"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "1815310a5a701bf9",
+   "ids": [
+    "1815310a5a701bf9"
+   ],
+   "title": "SVETOVALNI DELAVEC - M/Ž",
+   "company": "VRTEC OTONA ŽUPANČIČA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "part-time",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-08",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511167/#/pdm/3511167"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "c8c2481caa13ed45",
+   "ids": [
+    "c8c2481caa13ed45"
+   ],
+   "title": "AI Training Specialist - HTML Coding Expert",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 5,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-html-coding-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "487807bdaeec8a01",
+   "ids": [
+    "487807bdaeec8a01"
+   ],
+   "title": "AI Training Specialist - Data Annotation Expert",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 5,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-data-annotation-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "6fe8151343e12183",
+   "ids": [
+    "6fe8151343e12183"
+   ],
+   "title": "AI Training Specialist - Bash Scripting Expert",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 5,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-bash-scripting-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
    "id": "3e9f5bde9000e451",
@@ -1412,6 +2296,64 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
+   "id": "21413feb48366d3f",
+   "ids": [
+    "21413feb48366d3f"
+   ],
+   "title": "Svetovalec za specializacije in javna pooblastila",
+   "company": "ZBORNICA ZDRAVSTVENE IN BABIŠKE NEGE SLOVENIJE - ZVEZA STROKOVNIH DRUŠTEV MEDICINSKIH SESTER, BABIC IN ZDRAVSTVENIH TEHNIKOV SLOVENIJE",
+   "location": "Ljubljana",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-07",
+   "experience": "1+ do 3 leta",
+   "minYears": 1,
+   "seniority": "junior",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 65,
+   "parts": {
+    "relevance": 24,
+    "experience": 7,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (1+ do 3 leta) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mojedelo",
+     "label": "MojeDelo",
+     "url": "https://www.mojedelo.com/job-ad/svetovalec-za-specializacije-in-javna-pooblastila/569815a9-b50f-4b9f-908c-7a5ccce3cd5d"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
    "id": "aa921830db45ac9f",
    "ids": [
     "aa921830db45ac9f"
@@ -1460,6 +2402,61 @@
     }
    ],
    "firstSeenAt": "2026-11-27T18:23:25.919Z"
+  },
+  {
+   "id": "a8289f149167d0cc",
+   "ids": [
+    "a8289f149167d0cc"
+   ],
+   "title": "STROKOVNI DELAVEC / STROKOVNA DELAVKA - M/Ž",
+   "company": "DRUŠTVO ŽENSKA SVETOVALNICA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-15",
+   "experience": "9 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": "2.400,00 EUR bruto mesečno",
+   "area": "counselling",
+   "areas": [
+    "counselling",
+    "institutions"
+   ],
+   "score": 64,
+   "parts": {
+    "relevance": 28,
+    "experience": 7,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511090/#/pdm/3511090"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
    "id": "56e7bc9a685ae530",
@@ -1518,6 +2515,126 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "505bf4de69aab445",
+   "ids": [
+    "505bf4de69aab445"
+   ],
+   "title": "STROKOVNI SODELAVEC V PROGRAMU - TERAPEVTSKA SKUPNOST ZA ZASVOJENE S PRIDRUŽENIMI TEŽAVAMI V DUŠEVNEM ZDRAVJU - M/Ž",
+   "company": "ZAVOD PELIKAN - KARITAS ZAVOD ZA SOCIALNO VARSTVENO, PREVENTIVNO, VZGOJNO IZOBRAŽEVALNO IN ZDRAVSTVENO DELO",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-05",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 63,
+   "parts": {
+    "relevance": 24,
+    "experience": 5,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3510858/#/pdm/3510858"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "3bb34026547cca63",
+   "ids": [
+    "3bb34026547cca63"
+   ],
+   "title": "RAZISKOVALEC H017004 - VREDNOTENJE KULTURNE DEDIŠČINE - M/Ž",
+   "company": "UNIVERZA V LJUBLJANI",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "part-time",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-03",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": "2.218,51 EUR bruto mesečno",
+   "area": "related",
+   "areas": [
+    "related"
+   ],
+   "score": 63,
+   "parts": {
+    "relevance": 24,
+    "experience": 3,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 7,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Druge sorodne pozicije«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    },
+    {
+     "kind": "fit",
+     "text": "Tematika: kultura in dediščina"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3510844/#/pdm/3510844"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
    "id": "a1f6f02e81bd2f96",
@@ -1637,6 +2754,61 @@
    "firstSeenAt": "2026-11-20T17:09:49.786Z"
   },
   {
+   "id": "8cf4774b24f8265a",
+   "ids": [
+    "8cf4774b24f8265a"
+   ],
+   "title": "STROKOVNI DELAVEC NA CSD II, ENOTA LJUBLJANA CENTER - M/Ž",
+   "company": "Center za socialno delo Ljubljana",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-10",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling",
+    "institutions"
+   ],
+   "score": 62,
+   "parts": {
+    "relevance": 28,
+    "experience": 5,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3505966/#/pdm/3505966"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
    "id": "6618a00e98f1b2ab",
    "ids": [
     "6618a00e98f1b2ab"
@@ -1745,6 +2917,60 @@
     }
    ],
    "firstSeenAt": "2026-11-23T20:28:21.158Z"
+  },
+  {
+   "id": "bf0628403c19542c",
+   "ids": [
+    "bf0628403c19542c"
+   ],
+   "title": "Mathematics AI Trainer and Data Specialist (Fluent in Russian)",
+   "company": "Rise Data Labs",
+   "location": "57 countries incl. Slovenia",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 61,
+   "parts": {
+    "relevance": 24,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-trainer-and-data-specialist-fluent-in-russian?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
    "id": "14b01b4d5df8a09e",
