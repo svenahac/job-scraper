@@ -1,77 +1,77 @@
 {
- "generatedAt": "2026-11-30T21:37:58.976Z",
+ "generatedAt": "2026-12-02T17:00:13.779Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3305,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 3596,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 413,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 389,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 199,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 185,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 50,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 117,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 130,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 138,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "eucareers",
    "label": "EU Careers",
    "ok": true,
-   "count": 132,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 128,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 91,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 85,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 24,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 21,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 57,
-   "lastOkAt": "2026-11-30T21:37:58.976Z",
+   "count": 81,
+   "lastOkAt": "2026-12-02T17:00:13.779Z",
    "error": null
   }
  ],
@@ -174,6 +174,64 @@
    "firstSeenAt": "2026-11-25T18:47:43.648Z"
   },
   {
+   "id": "4f4aef086b078f1f",
+   "ids": [
+    "4f4aef086b078f1f"
+   ],
+   "title": "Junior Learning Specialist Global",
+   "company": "Glovo",
+   "location": "Barcelona, Catalonia, Spain",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-02",
+   "deadline": null,
+   "experience": null,
+   "minYears": null,
+   "seniority": "junior",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 80,
+   "parts": {
+    "relevance": 35,
+    "experience": 6,
+    "workMode": 15,
+    "level": 15,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Začetna / junior pozicija"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "linkedin",
+     "label": "LinkedIn",
+     "url": "https://es.linkedin.com/jobs/view/junior-learning-specialist-global-at-glovo-4496925778"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
    "id": "27bf72859c498daa",
    "ids": [
     "27bf72859c498daa"
@@ -234,6 +292,72 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "7a1280ccb01f4f7d",
+   "ids": [
+    "7a1280ccb01f4f7d"
+   ],
+   "title": "Ekspert izobraževanja in usposabljanja (d/ž/m)",
+   "company": "Lek farmacevtska družba d.d.",
+   "location": "Ljubljana",
+   "locationClass": "ljubljana",
+   "workMode": "hybrid",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-13",
+   "experience": "1+ do 3 leta",
+   "minYears": 1,
+   "seniority": "junior",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 77,
+   "parts": {
+    "relevance": 35,
+    "experience": 9,
+    "workMode": 13,
+    "level": 10,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: organizacija izobraževanj"
+    },
+    {
+     "kind": "fit",
+     "text": "Hibridno delo (delno od doma)"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (1+ do 3 leta) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mojedelo",
+     "label": "MojeDelo",
+     "url": "https://www.mojedelo.com/job-ad/ekspert-izobrazevanja-in-usposabljanja-d-z-m/56218e44-f4d7-4a77-8f2d-0f77f8308df1"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "e9ef6fbb317c0f80",
@@ -688,18 +812,18 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
-   "id": "69a412db18fbb5f3",
+   "id": "f475f303b78baae9",
    "ids": [
-    "69a412db18fbb5f3"
+    "f475f303b78baae9"
    ],
-   "title": "STROKOVNI DELAVEC NA CSD II - EVROPSKI PROJEKT PSSV - M/Ž",
+   "title": "STROKOVNI DELAVEC NA CSD II - EVROPSKI PROJEKT PSSV – ENOTA MOSTE-POLJE - M/Ž",
    "company": "Center za socialno delo Ljubljana",
    "location": "LJUBLJANA",
    "locationClass": "ljubljana",
    "workMode": "onsite",
    "employmentType": "fixed-term",
-   "postedAt": "2026-11-20",
-   "deadline": "2026-11-30",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-12",
    "experience": "6 mes",
    "minYears": null,
    "seniority": "unknown",
@@ -746,10 +870,10 @@
     {
      "source": "zrsz",
      "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3507638/#/pdm/3507638"
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511961/#/pdm/3511961"
     }
    ],
-   "firstSeenAt": "2026-11-20T17:09:49.786Z"
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "0f3c70d1a2e06147",
@@ -1076,6 +1200,114 @@
    "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
+   "id": "ccf93f7c5c27cc8a",
+   "ids": [
+    "ccf93f7c5c27cc8a"
+   ],
+   "title": "Mathematics AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/mathematics-ai-training-specialist?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "c3da88157c727f93",
+   "ids": [
+    "c3da88157c727f93"
+   ],
+   "title": "AI Training Specialist - Python Developer",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": "15–45 USD/hour",
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 72,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 15,
+    "level": 10,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
    "id": "8c17287a879011e8",
    "ids": [
     "8c17287a879011e8"
@@ -1140,6 +1372,69 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "0680b92191a02950",
+   "ids": [
+    "0680b92191a02950"
+   ],
+   "title": "STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI VII/2-I, D057021 - M/Ž",
+   "company": "UNIVERZA V LJUBLJANI, NARAVOSLOVNOTEHNIŠKA FAKULTETA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-10",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": "2.424,22 EUR bruto mesečno",
+   "area": "projects",
+   "areas": [
+    "projects",
+    "institutions"
+   ],
+   "score": 71,
+   "parts": {
+    "relevance": 28,
+    "experience": 9,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Projekti in koordinacija«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: SAP"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512427/#/pdm/3512427"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "61f07b8e73526951",
@@ -1209,69 +1504,66 @@
    "firstSeenAt": "2026-11-25T18:47:43.648Z"
   },
   {
-   "id": "b1dfdfcf15fbc67f",
+   "id": "bbebd1e9353b0f71",
    "ids": [
-    "b1dfdfcf15fbc67f"
+    "bbebd1e9353b0f71"
    ],
-   "title": "STROKOVNI SODELAVEC NA CSD – STORITVE, KRIZNE NAMESTITVE IN PROGRAMI II – EVROPSKI PROJEKT PSSV - M/Ž",
-   "company": "Center za socialno delo Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-20",
-   "deadline": "2026-11-30",
-   "experience": "9 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "projects",
+   "title": "Education Expert - Curriculum Specialist - AI Trainer",
+   "company": "Mercor",
+   "location": "107 countries incl. Slovenia",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "part-time",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": 3,
+   "seniority": "mid",
+   "salary": "45–55 USD/hour",
+   "area": "education",
    "areas": [
-    "projects",
-    "counselling",
-    "institutions",
-    "related"
+    "education"
    ],
-   "score": 71,
+   "score": 70,
    "parts": {
     "relevance": 35,
-    "experience": 5,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 7,
+    "experience": 3,
+    "workMode": 15,
+    "level": 8,
+    "location": 9,
+    "organisation": 0,
     "penalty": 0
    },
    "reasons": [
     {
      "kind": "fit",
-     "text": "Naziv ustreza področju »Projekti in koordinacija«"
+     "text": "Naziv ustreza področju »Izobraževanje odraslih in izobraževalni programi«"
     },
     {
      "kind": "fit",
-     "text": "Ujema se s tvojimi izkušnjami: EU-projekti"
+     "text": "Delo na daljavo"
     },
     {
      "kind": "fit",
-     "text": "Ljubljana z okolico"
+     "text": "Zahtevane izkušnje (Mid-level) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
     },
     {
      "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    },
-    {
-     "kind": "fit",
-     "text": "Tematika: EU-projekti"
+     "text": "Odprto za kandidate iz Slovenije"
     }
    ],
    "sources": [
     {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3507640/#/pdm/3507640"
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/mercor/jobs/education-expert-curriculum-specialist-ai-trainer?utm_source=api"
     }
    ],
-   "firstSeenAt": "2026-11-20T17:09:49.786Z"
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "1415da0ec19b4709",
@@ -1438,6 +1730,130 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "1740391d2b84e64a",
+   "ids": [
+    "1740391d2b84e64a"
+   ],
+   "title": "L&D Evaluator - Training Expert",
+   "company": "Mercor",
+   "location": "107 countries incl. Slovenia",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": 5,
+   "seniority": "mid",
+   "salary": "80–120 USD/hour",
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 69,
+   "parts": {
+    "relevance": 35,
+    "experience": 7,
+    "workMode": 15,
+    "level": 3,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Zahteva 5+ let izkušenj"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/mercor/jobs/l-d-evaluator-training-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "73ca132718a9a55e",
+   "ids": [
+    "73ca132718a9a55e"
+   ],
+   "title": "Higher Education Expert - Curriculum Design",
+   "company": "Mercor",
+   "location": "107 countries incl. Slovenia",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "experience": "Senior",
+   "minYears": null,
+   "seniority": "mid",
+   "salary": "60–70 USD/hour",
+   "area": "education",
+   "areas": [
+    "education"
+   ],
+   "score": 69,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 15,
+    "level": 5,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje odraslih in izobraževalni programi«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: Workday"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/mercor/jobs/higher-education-expert-curriculum-design-3017173056?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "7c8c75ce7e244d0f",
@@ -1684,6 +2100,235 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "0b2575f5fd06a4e1",
+   "ids": [
+    "0b2575f5fd06a4e1"
+   ],
+   "title": "STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI VII/2-I, D057021 - M/Ž",
+   "company": "UNIVERZA V LJUBLJANI, NARAVOSLOVNOTEHNIŠKA FAKULTETA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-10",
+   "experience": "1 leto",
+   "minYears": 1,
+   "seniority": "junior",
+   "salary": "2.424,22 EUR bruto mesečno",
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 24,
+    "experience": 9,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: SAP"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (1 leto) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512408/#/pdm/3512408"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "389caf89bcf5de9d",
+   "ids": [
+    "389caf89bcf5de9d"
+   ],
+   "title": "E047067 SOCIALNI DELAVEC - DELO Z OSEBAMI S PSIHIČNO MOTNJO - M/Ž",
+   "company": "ZDRAVSTVENI DOM LJUBLJANA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-10",
+   "experience": "2 leti",
+   "minYears": 2,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 4,
+    "level": 13,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3497806/#/pdm/3497806"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "ba8cd11af42e87cf",
+   "ids": [
+    "ba8cd11af42e87cf"
+   ],
+   "title": "STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI VII/2-I; ŠIFRA DEL. MESTA D057021 - M/Ž",
+   "company": "UNIVERZA V LJUBLJANI, AKADEMIJA ZA LIKOVNO UMETNOST IN OBLIKOVANJE",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-14",
+   "experience": "3 leta",
+   "minYears": 3,
+   "seniority": "mid",
+   "salary": "2.424,22 EUR bruto mesečno",
+   "area": "projects",
+   "areas": [
+    "projects",
+    "institutions"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 28,
+    "experience": 7,
+    "workMode": 4,
+    "level": 13,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Projekti in koordinacija«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (3 leta) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512254/#/pdm/3512254"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "f6df2526ee874dc4",
+   "ids": [
+    "f6df2526ee874dc4"
+   ],
+   "title": "SVETOVALNI DELAVEC - M/Ž",
+   "company": "VRTEC JARŠE",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "part-time",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-04",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511690/#/pdm/3511690"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "d658a77dbb179a10",
@@ -2696,32 +3341,33 @@
    "firstSeenAt": "2026-11-24T18:30:36.237Z"
   },
   {
-   "id": "621966fb3c7c09c9",
+   "id": "fc68552eba41ce0d",
    "ids": [
-    "621966fb3c7c09c9"
+    "fc68552eba41ce0d"
    ],
-   "title": "Strokovni sodelavec VII/2 (III) (m/ž)",
-   "company": "Univerzitetni klinični center Ljubljana",
-   "location": "Ljubljana",
+   "title": "STROKOVNI DELAVEC NA CSD II (ODDELEK ZA VARSTVO MLADOLETNIKOV) - ENOTA VIČ-RUDNIK - M/Ž",
+   "company": "Center za socialno delo Ljubljana",
+   "location": "LJUBLJANA",
    "locationClass": "ljubljana",
    "workMode": "onsite",
    "employmentType": "permanent",
-   "postedAt": "2026-11-20",
-   "deadline": "2026-11-30",
-   "experience": "0 do 1 leto",
-   "minYears": 0,
-   "seniority": "junior",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-10",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
    "salary": null,
    "area": "counselling",
    "areas": [
-    "counselling"
+    "counselling",
+    "institutions"
    ],
-   "score": 63,
+   "score": 62,
    "parts": {
-    "relevance": 24,
+    "relevance": 28,
     "experience": 5,
     "workMode": 4,
-    "level": 15,
+    "level": 10,
     "location": 10,
     "organisation": 5,
     "penalty": 0
@@ -2730,10 +3376,6 @@
     {
      "kind": "fit",
      "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (0 do 1 leto) ustrezajo tvojemu profilu"
     },
     {
      "kind": "fit",
@@ -2746,12 +3388,239 @@
    ],
    "sources": [
     {
-     "source": "mojedelo",
-     "label": "MojeDelo",
-     "url": "https://www.mojedelo.com/job-ad/strokovni-sodelavec-vii-2-iii-m-z/f9b0ed56-beed-4f21-85ee-5425899fe1d9"
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512296/#/pdm/3512296"
     }
    ],
-   "firstSeenAt": "2026-11-20T17:09:49.786Z"
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "3ff7ae417a98fd95",
+   "ids": [
+    "3ff7ae417a98fd95"
+   ],
+   "title": "STROKOVNI DELAVEC NA CSD III  - ENOTA LJUBLJANA ŠIŠKA -- M/Ž - M/Ž",
+   "company": "Center za socialno delo Ljubljana",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-10",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling",
+    "institutions"
+   ],
+   "score": 62,
+   "parts": {
+    "relevance": 28,
+    "experience": 5,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512222/#/pdm/3512222"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "393878f2612c505e",
+   "ids": [
+    "393878f2612c505e"
+   ],
+   "title": "SOCIALNI PEDAGOG - M/Ž",
+   "company": "RKS - ZVEZA ZDRUŽENJ; ZDRAVILIŠČE RKS DEBELI RTIČ",
+   "location": "KOPER",
+   "locationClass": "coast",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-11",
+   "experience": "3 leta",
+   "minYears": 3,
+   "seniority": "mid",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 62,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 4,
+    "level": 13,
+    "location": 5,
+    "organisation": 5,
+    "penalty": -5
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (3 leta) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Koper ali Izola"
+    },
+    {
+     "kind": "warn",
+     "text": "Zahteva italijanščino"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511413/#/pdm/3511413"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "20941e9a4b8fc349",
+   "ids": [
+    "20941e9a4b8fc349"
+   ],
+   "title": "STROKOVNI DELAVEC NA CSD I - ENOTA LJUBLJANA ŠIŠKA - M/Ž",
+   "company": "Center za socialno delo Ljubljana",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-16",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling",
+    "institutions"
+   ],
+   "score": 62,
+   "parts": {
+    "relevance": 28,
+    "experience": 5,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511328/#/pdm/3511328"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "4d63ee9206450f63",
+   "ids": [
+    "4d63ee9206450f63"
+   ],
+   "title": "STROKOVNI DELAVEC NA CSD I - ENOTA VRHNIKA - M/Ž",
+   "company": "Center za socialno delo Ljubljana",
+   "location": "VRHNIKA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-16",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling",
+    "institutions"
+   ],
+   "score": 62,
+   "parts": {
+    "relevance": 28,
+    "experience": 5,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511308/#/pdm/3511308"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "8cf4774b24f8265a",
@@ -3031,64 +3900,6 @@
    "firstSeenAt": "2026-11-27T18:23:25.919Z"
   },
   {
-   "id": "ec10d5c3c78ae44c",
-   "ids": [
-    "ec10d5c3c78ae44c"
-   ],
-   "title": "STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI VI-II, ŠIFRA DM D056006, NA INŠTITUTU ZA FARMAKOLOGIJO IN EKSPERIMENTALNO TOKSIKOLOGIJO NA MEDICINSKI FAKULTETI UL - M/Ž",
-   "company": "UNIVERZA V LJUBLJANI, MEDICINSKA FAKULTETA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-23",
-   "deadline": "2026-12-01",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 61,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3508236/#/pdm/3508236"
-    }
-   ],
-   "firstSeenAt": "2026-11-23T20:28:21.158Z"
-  },
-  {
    "id": "335816678ab9e068",
    "ids": [
     "335816678ab9e068",
@@ -3153,35 +3964,35 @@
    "firstSeenAt": "2026-11-23T20:28:21.158Z"
   },
   {
-   "id": "c892da41ae39850a",
+   "id": "281e239c862ed4f3",
    "ids": [
-    "c892da41ae39850a"
+    "281e239c862ed4f3"
    ],
-   "title": "SAMOSTOJNI SVETOVALEC PODROČJA III – PROJEKT  RAZVOJ IN VZPOSTAVITEV NOVEGA STORITVENEGA MODELA ZRSZ S KREPITVIJO DIGITALNEGA POSLOVANJA – NSM (NOVI STORITVENI MODEL), CS, DELOVNO PODROČJE ZA ZAPOSLOVANJE IN AKTIVNO POLITIKO ZAPOSLOVANJA, SLUŽBA ZA VSEŽIVLJENJSKO KARIERNO ORIENTACIJO - M/Ž",
-   "company": "ZAVOD REPUBLIKE SLOVENIJE ZA ZAPOSLOVANJE",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
+   "title": "SOCIALNI DELAVEC - M/Ž",
+   "company": "DOM UPOKOJENCEV PTUJ",
+   "location": "KOPER",
+   "locationClass": "coast",
    "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-16",
-   "deadline": "2026-12-01",
-   "experience": "5 let",
-   "minYears": 5,
-   "seniority": "mid",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-10",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
    "salary": null,
    "area": "counselling",
    "areas": [
     "counselling"
    ],
-   "score": 61,
+   "score": 60,
    "parts": {
     "relevance": 35,
-    "experience": 5,
+    "experience": 3,
     "workMode": 4,
-    "level": 8,
-    "location": 7,
-    "organisation": 7,
-    "penalty": -5
+    "level": 10,
+    "location": 8,
+    "organisation": 0,
+    "penalty": 0
    },
    "reasons": [
     {
@@ -3189,34 +4000,181 @@
      "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
     },
     {
-     "kind": "warn",
-     "text": "Zahteva 5+ let izkušenj"
-    },
-    {
      "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "warn",
-     "text": "Zahteva nemščino"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    },
-    {
-     "kind": "fit",
-     "text": "Tematika: vseživljenjsko učenje"
+     "text": "Koper ali Izola"
     }
    ],
    "sources": [
     {
      "source": "zrsz",
      "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3505654/#/pdm/3505654"
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512681/#/pdm/3512681"
     }
    ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "d5abdadcbfcfe85e",
+   "ids": [
+    "d5abdadcbfcfe85e"
+   ],
+   "title": "Strokovni sodelavec za promocijo izobraževalnih gradiv (m/ž)",
+   "company": "DZS, založništvo in trgovina d.d.",
+   "location": "Ljubljana",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-16",
+   "experience": "0 do 1 leto",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": null,
+   "area": "related",
+   "areas": [
+    "related"
+   ],
+   "score": 60,
+   "parts": {
+    "relevance": 24,
+    "experience": 7,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Druge sorodne pozicije«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (0 do 1 leto) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mojedelo",
+     "label": "MojeDelo",
+     "url": "https://www.mojedelo.com/job-ad/strokovni-sodelavec-za-promocijo-izobrazevalnih-gradiv-m-z/38870fa3-b288-495f-9b92-159695e6a52f"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "0d7805599e9d5ee5",
+   "ids": [
+    "0d7805599e9d5ee5"
+   ],
+   "title": "STROKOVNI DELAVEC V PROGRAMU - M/Ž",
+   "company": "Center za socialno delo Osrednja Slovenija - vzhod",
+   "location": "DOMŽALE",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-09",
+   "experience": "6 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "counselling",
+    "institutions"
+   ],
+   "score": 60,
+   "parts": {
+    "relevance": 28,
+    "experience": 3,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3504931/#/pdm/3504931"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
+   "id": "ddf569f5cd9b8309",
+   "ids": [
+    "ddf569f5cd9b8309"
+   ],
+   "title": "Ekspert izobraževanja in usposabljanja (d/ž/m) / Training & Learning Operations Expert (d/f/m)",
+   "company": "Lek, a Sandoz company",
+   "location": "Ljubljana, Ljubljana, Slovenia",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "experience": null,
+   "minYears": null,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 60,
+   "parts": {
+    "relevance": 35,
+    "experience": 6,
+    "workMode": 4,
+    "level": 5,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "linkedin",
+     "label": "LinkedIn",
+     "url": "https://si.linkedin.com/jobs/view/ekspert-izobra%C5%BEevanja-in-usposabljanja-d-%C5%BE-m-training-learning-operations-expert-d-f-m-at-lek-a-sandoz-company-4496775761"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "5df01cba3296b688",
@@ -3279,6 +4237,64 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "9b2d039a3834f97b",
+   "ids": [
+    "9b2d039a3834f97b"
+   ],
+   "title": "SAMOSTOJNI STROKOVNI SODELAVEC VI (G026018) - M/Ž",
+   "company": "CANKARJEV DOM, KULTURNI IN KONGRESNI CENTER",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-02",
+   "deadline": "2026-12-12",
+   "experience": "3 leta",
+   "minYears": 3,
+   "seniority": "mid",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 59,
+   "parts": {
+    "relevance": 24,
+    "experience": 3,
+    "workMode": 4,
+    "level": 13,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (3 leta) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511986/#/pdm/3511986"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "511a7cf0937171e8",
@@ -3387,118 +4403,6 @@
     }
    ],
    "firstSeenAt": "2026-11-25T18:47:43.648Z"
-  },
-  {
-   "id": "cf7af2787af7519c",
-   "ids": [
-    "cf7af2787af7519c"
-   ],
-   "title": "STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI V-II (ŠIFRA DM: D055008) ZA PODROČJE OSNOVNI MEHANIZMI HOMEOSTAZE – M/Ž - M/Ž",
-   "company": "UNIVERZA V LJUBLJANI, Zdravstvena fakulteta",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-25",
-   "deadline": null,
-   "experience": null,
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 59,
-   "parts": {
-    "relevance": 24,
-    "experience": 6,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509542/#/pdm/3509542"
-    }
-   ],
-   "firstSeenAt": "2026-11-25T18:47:43.648Z"
-  },
-  {
-   "id": "b9d85fea21c9d860",
-   "ids": [
-    "b9d85fea21c9d860"
-   ],
-   "title": "ZDR. ADMINISTRATIVNI SODELAVEC V (I) E045020 NA INŠTITUTU ZA PATOLOGIJO NA UL MEDICINSKI FAKULTETI - M/Ž",
-   "company": "UNIVERZA V LJUBLJANI, MEDICINSKA FAKULTETA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-23",
-   "deadline": "2026-11-30",
-   "experience": "2 leti",
-   "minYears": 2,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 59,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 4,
-    "level": 13,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3508217/#/pdm/3508217"
-    }
-   ],
-   "firstSeenAt": "2026-11-23T20:28:21.158Z"
   },
   {
    "id": "c33269fbd65a9434",
@@ -3967,6 +4871,56 @@
    "firstSeenAt": "2026-11-20T17:09:49.786Z"
   },
   {
+   "id": "64c893b3bb1c78d5",
+   "ids": [
+    "64c893b3bb1c78d5"
+   ],
+   "title": "Strokovni sodelavec VII/2-II (8017) | Inšpektorat Republike Slovenije za šolstvo (Ministrstvo za izobraževanje, znanost in mladino)",
+   "company": "Vlada Republike Slovenije",
+   "location": "Ljubljana, Ljubljana, Slovenia",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-02",
+   "deadline": null,
+   "experience": null,
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "related",
+   "areas": [
+    "related"
+   ],
+   "score": 54,
+   "parts": {
+    "relevance": 24,
+    "experience": 6,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Druge sorodne pozicije«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "linkedin",
+     "label": "LinkedIn",
+     "url": "https://si.linkedin.com/jobs/view/strokovni-sodelavec-vii-2-ii-8017-in%C5%A1pektorat-republike-slovenije-za-%C5%A1olstvo-ministrstvo-za-izobra%C5%BEevanje-znanost-in-mladino-at-vlada-republike-slovenije-4497621139"
+    }
+   ],
+   "firstSeenAt": "2026-12-02T17:00:13.779Z"
+  },
+  {
    "id": "b087ba33abae1591",
    "ids": [
     "b087ba33abae1591"
@@ -4302,64 +5256,6 @@
     }
    ],
    "firstSeenAt": "2026-11-27T18:23:25.919Z"
-  },
-  {
-   "id": "7f0145c6df0f4e88",
-   "ids": [
-    "7f0145c6df0f4e88"
-   ],
-   "title": "STROKOVNI SODELAVEC - PROJEKTNI VODJA - M/Ž",
-   "company": "ŠENT - SLOVENSKO ZDRUŽENJE ZA DUŠEVNO ZDRAVJE",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-24",
-   "deadline": "2026-11-30",
-   "experience": "2 leti",
-   "minYears": 2,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 51,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 8,
-    "location": 10,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "warn",
-     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509018/#/pdm/3509018"
-    }
-   ],
-   "firstSeenAt": "2026-11-24T18:30:36.237Z"
   },
   {
    "id": "f0459c9635ee3857",
