@@ -1,45 +1,45 @@
 {
- "generatedAt": "2026-12-05T17:26:04.955Z",
+ "generatedAt": "2026-12-06T17:23:58.912Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3255,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "count": 3045,
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 396,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "count": 377,
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 179,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "count": 172,
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 115,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "count": 112,
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 139,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "count": 136,
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
@@ -47,7 +47,7 @@
    "label": "EU Careers",
    "ok": true,
    "count": 126,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
@@ -55,7 +55,7 @@
    "label": "EuroBrussels",
    "ok": true,
    "count": 83,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
@@ -63,15 +63,15 @@
    "label": "Euractiv Jobs",
    "ok": true,
    "count": 23,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 88,
-   "lastOkAt": "2026-12-05T17:26:04.955Z",
+   "count": 86,
+   "lastOkAt": "2026-12-06T17:23:58.912Z",
    "error": null
   }
  ],
@@ -2900,64 +2900,6 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
-   "id": "505bf4de69aab445",
-   "ids": [
-    "505bf4de69aab445"
-   ],
-   "title": "STROKOVNI SODELAVEC V PROGRAMU - TERAPEVTSKA SKUPNOST ZA ZASVOJENE S PRIDRUŽENIMI TEŽAVAMI V DUŠEVNEM ZDRAVJU - M/Ž",
-   "company": "ZAVOD PELIKAN - KARITAS ZAVOD ZA SOCIALNO VARSTVENO, PREVENTIVNO, VZGOJNO IZOBRAŽEVALNO IN ZDRAVSTVENO DELO",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-30",
-   "deadline": "2026-12-05",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 63,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3510858/#/pdm/3510858"
-    }
-   ],
-   "firstSeenAt": "2026-11-30T21:37:58.976Z"
-  },
-  {
    "id": "e02e8c358b46dffe",
    "ids": [
     "e02e8c358b46dffe"
@@ -3959,114 +3901,6 @@
    "firstSeenAt": "2026-12-04T17:17:29.227Z"
   },
   {
-   "id": "3c1fda8cc5df4748",
-   "ids": [
-    "3c1fda8cc5df4748"
-   ],
-   "title": "STROKOVNI DELAVEC NA CSD – KRIZNE NAMESTITVE  (KRIZNI CENTER ZA MLADE) - M/Ž",
-   "company": "Center za socialno delo Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-25",
-   "deadline": "2026-12-05",
-   "experience": "6 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 58,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509594/#/pdm/3509594"
-    }
-   ],
-   "firstSeenAt": "2026-11-25T18:47:43.648Z"
-  },
-  {
-   "id": "30a2519290f185ec",
-   "ids": [
-    "30a2519290f185ec"
-   ],
-   "title": "STROKOVNI DELAVEC NA CSD – KRIZNE NAMESTITVE  (KRIZNI CENTER ZA MLADE) - M/Ž",
-   "company": "Center za socialno delo Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-25",
-   "deadline": "2026-12-05",
-   "experience": "6 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 58,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509596/#/pdm/3509596"
-    }
-   ],
-   "firstSeenAt": "2026-11-25T18:47:43.648Z"
-  },
-  {
    "id": "dca09f988297a67a",
    "ids": [
     "dca09f988297a67a"
@@ -4577,64 +4411,6 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
-  },
-  {
-   "id": "f2d7fa70d60dffd3",
-   "ids": [
-    "f2d7fa70d60dffd3"
-   ],
-   "title": "STROKOVNI SODELAVEC VII/2 (I), (E097170), ZA POTREBE KLINIČNEGA INŠTITUTA ZA MEDICINO DELA, PROMETA IN ŠPORTA, ENOTA ZA RAZISKOVALNO DEJAVNOST IN IZOBRAŽEVANJE - M/Ž",
-   "company": "UNIVERZITETNI KLINIČNI CENTER LJUBLJANA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-11-27",
-   "deadline": "2026-12-05",
-   "experience": "6 let",
-   "minYears": 6,
-   "seniority": "senior",
-   "salary": null,
-   "area": "related",
-   "areas": [
-    "related"
-   ],
-   "score": 51,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 3,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Druge sorodne pozicije«"
-    },
-    {
-     "kind": "warn",
-     "text": "Zahteva 6+ let izkušenj"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3510770/#/pdm/3510770"
-    }
-   ],
-   "firstSeenAt": "2026-11-27T18:23:25.919Z"
   },
   {
    "id": "f0459c9635ee3857",
