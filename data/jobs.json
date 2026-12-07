@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-06T17:23:58.912Z",
+ "generatedAt": "2026-12-07T22:04:01.428Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3045,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "count": 3287,
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 377,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "count": 394,
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 172,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "count": 179,
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 112,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "count": 119,
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "label": "Himalayas",
    "ok": true,
    "count": 136,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
@@ -47,23 +47,23 @@
    "label": "EU Careers",
    "ok": true,
    "count": 126,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 83,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "count": 74,
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 23,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "count": 21,
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   },
   {
@@ -71,7 +71,7 @@
    "label": "EURES",
    "ok": true,
    "count": 86,
-   "lastOkAt": "2026-12-06T17:23:58.912Z",
+   "lastOkAt": "2026-12-07T22:04:01.428Z",
    "error": null
   }
  ],
@@ -358,60 +358,6 @@
     }
    ],
    "firstSeenAt": "2026-12-02T17:00:13.779Z"
-  },
-  {
-   "id": "d2da734582134ddc",
-   "ids": [
-    "d2da734582134ddc"
-   ],
-   "title": "Clinical Education Specialist, EMEA",
-   "company": "Align Technology",
-   "location": "Madrid, Community of Madrid, Spain",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "unknown",
-   "postedAt": "2026-10-28",
-   "deadline": null,
-   "experience": null,
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "education",
-   "areas": [
-    "education"
-   ],
-   "score": 75,
-   "parts": {
-    "relevance": 35,
-    "experience": 6,
-    "workMode": 15,
-    "level": 10,
-    "location": 9,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Izobraževanje odraslih in izobraževalni programi«"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    }
-   ],
-   "sources": [
-    {
-     "source": "linkedin",
-     "label": "LinkedIn",
-     "url": "https://es.linkedin.com/jobs/view/clinical-education-specialist-emea-at-align-technology-4483877628"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
    "id": "5f90eb60d200700f",
@@ -1262,6 +1208,71 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
+   "id": "6f9c47af6203565d",
+   "ids": [
+    "6f9c47af6203565d"
+   ],
+   "title": "STROKOVNI SODELAVEC NA CSD – STORITVE, KRIZNE NAMESTITVE IN PROGRAMI II – EVROPSKI PROJEKT PSSV – ENOTA LJUBLJANA BEŽIGRAD - M/Ž",
+   "company": "Center za socialno delo Ljubljana",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-07",
+   "deadline": "2026-12-17",
+   "experience": "9 mes",
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "projects",
+   "areas": [
+    "projects",
+    "counselling",
+    "institutions",
+    "related"
+   ],
+   "score": 71,
+   "parts": {
+    "relevance": 35,
+    "experience": 5,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 7,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Projekti in koordinacija«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: EU-projekti"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    },
+    {
+     "kind": "fit",
+     "text": "Tematika: EU-projekti"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514101/#/pdm/3514101"
+    }
+   ],
+   "firstSeenAt": "2026-12-07T22:04:01.428Z"
+  },
+  {
    "id": "fbbadd91a598b849",
    "ids": [
     "fbbadd91a598b849"
@@ -1572,114 +1583,6 @@
     }
    ],
    "firstSeenAt": "2026-11-25T18:47:43.648Z"
-  },
-  {
-   "id": "89565c5be2977d0e",
-   "ids": [
-    "89565c5be2977d0e"
-   ],
-   "title": "Socialni delavec II (m/ž) Supas, služba za socialne zadeve",
-   "company": "UNIVERZITETNI KLINIČNI CENTER LJUBLJANA",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "unknown",
-   "postedAt": "2026-11-10",
-   "deadline": "2026-11-23",
-   "experience": null,
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 70,
-   "parts": {
-    "relevance": 35,
-    "experience": 6,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "optius",
-     "label": "Optius",
-     "url": "https://www.optius.com/iskalci/prosta-delovna-mesta/socialni-delavec-ii-mz-supas-sluzba-za-socialne-zadeve-966348-966348/"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
-  },
-  {
-   "id": "d07e5fc4f20bb997",
-   "ids": [
-    "d07e5fc4f20bb997"
-   ],
-   "title": "Socialni delavec III (m/ž) Supas, služba za socialne zadeva",
-   "company": "UNIVERZITETNI KLINIČNI CENTER LJUBLJANA",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "unknown",
-   "postedAt": "2026-11-10",
-   "deadline": "2026-11-23",
-   "experience": null,
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 70,
-   "parts": {
-    "relevance": 35,
-    "experience": 6,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "optius",
-     "label": "Optius",
-     "url": "https://www.optius.com/iskalci/prosta-delovna-mesta/socialni-delavec-iii-mz-supas-sluzba-za-socialne-zadeva-966347-966347/"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
    "id": "1740391d2b84e64a",
@@ -2900,6 +2803,64 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
+   "id": "38a6876291e14f52",
+   "ids": [
+    "38a6876291e14f52"
+   ],
+   "title": "Koordinator za razvoj projektov in podporo društvom",
+   "company": "Zveza društev upokojencev Slovenije (ZDUS)",
+   "location": "Ljubljana",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-07",
+   "deadline": "2026-12-15",
+   "experience": "3+ do 5 let",
+   "minYears": 3,
+   "seniority": "mid",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 63,
+   "parts": {
+    "relevance": 24,
+    "experience": 7,
+    "workMode": 4,
+    "level": 13,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (3+ do 5 let) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mojedelo",
+     "label": "MojeDelo",
+     "url": "https://www.mojedelo.com/job-ad/koordinator-za-razvoj-projektov-in-podporo-drustvom/de11ffe7-eedb-47ab-857e-63a9575a5523"
+    }
+   ],
+   "firstSeenAt": "2026-12-07T22:04:01.428Z"
+  },
+  {
    "id": "e02e8c358b46dffe",
    "ids": [
     "e02e8c358b46dffe"
@@ -3292,33 +3253,32 @@
    "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
-   "id": "6618a00e98f1b2ab",
+   "id": "480126681b57b1be",
    "ids": [
-    "6618a00e98f1b2ab"
+    "480126681b57b1be"
    ],
-   "title": "STROKOVNI DELAVEC NA CSD II - ENOTA GROSUPLJE - M/Ž",
-   "company": "Center za socialno delo Ljubljana",
-   "location": "GROSUPLJE",
+   "title": "KOORDINATOR VII/1 - DM 101 (C097032) - M/Ž",
+   "company": "ANDRAGOŠKI CENTER REPUBLIKE SLOVENIJE",
+   "location": "LJUBLJANA",
    "locationClass": "ljubljana",
    "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-26",
-   "deadline": "2026-12-06",
-   "experience": "6 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "counselling",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-07",
+   "deadline": "2026-12-10",
+   "experience": "2 leti",
+   "minYears": 2,
+   "seniority": "junior",
+   "salary": "2.012,14 EUR bruto mesečno",
+   "area": "institutions",
    "areas": [
-    "counselling",
     "institutions"
    ],
-   "score": 62,
+   "score": 61,
    "parts": {
-    "relevance": 28,
+    "relevance": 24,
     "experience": 5,
     "workMode": 4,
-    "level": 10,
+    "level": 13,
     "location": 10,
     "organisation": 5,
     "penalty": 0
@@ -3326,7 +3286,11 @@
    "reasons": [
     {
      "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
     },
     {
      "kind": "fit",
@@ -3341,10 +3305,10 @@
     {
      "source": "zrsz",
      "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3510101/#/pdm/3510101"
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514020/#/pdm/3514020"
     }
    ],
-   "firstSeenAt": "2026-11-26T18:35:25.619Z"
+   "firstSeenAt": "2026-12-07T22:04:01.428Z"
   },
   {
    "id": "bf0628403c19542c",
@@ -3791,6 +3755,60 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "7e26ed9076a2e022",
+   "ids": [
+    "7e26ed9076a2e022"
+   ],
+   "title": "STROKOVNI SODELAVEC VII/1 - M/Ž",
+   "company": "FESTIVAL LJUBLJANA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-07",
+   "deadline": "2026-12-10",
+   "experience": "1 leto",
+   "minYears": 1,
+   "seniority": "junior",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 58,
+   "parts": {
+    "relevance": 24,
+    "experience": 5,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (1 leto) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514089/#/pdm/3514089"
+    }
+   ],
+   "firstSeenAt": "2026-12-07T22:04:01.428Z"
   },
   {
    "id": "ecb1a628beb63737",
