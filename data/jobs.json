@@ -1,77 +1,77 @@
 {
- "generatedAt": "2026-12-07T22:04:01.428Z",
+ "generatedAt": "2026-12-08T20:45:44.299Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3287,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 3430,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 394,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 400,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 179,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 187,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 119,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 95,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 136,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 130,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "eucareers",
    "label": "EU Careers",
    "ok": true,
-   "count": 126,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 128,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 74,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 78,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 21,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 22,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 86,
-   "lastOkAt": "2026-12-07T22:04:01.428Z",
+   "count": 75,
+   "lastOkAt": "2026-12-08T20:45:44.299Z",
    "error": null
   }
  ],
@@ -230,68 +230,6 @@
     }
    ],
    "firstSeenAt": "2026-12-02T17:00:13.779Z"
-  },
-  {
-   "id": "27bf72859c498daa",
-   "ids": [
-    "27bf72859c498daa"
-   ],
-   "title": "Training Specialist",
-   "company": "Airalo",
-   "location": "148 countries incl. Slovenia",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-01",
-   "deadline": null,
-   "experience": "Mid-level",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": "1,092,400–1,638,600 PHP/year",
-   "area": "ld",
-   "areas": [
-    "ld"
-   ],
-   "score": 78,
-   "parts": {
-    "relevance": 35,
-    "experience": 7,
-    "workMode": 15,
-    "level": 10,
-    "location": 9,
-    "organisation": 2,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ujema se s tvojimi izkušnjami: andragogika"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    },
-    {
-     "kind": "fit",
-     "text": "Tematika: vseživljenjsko učenje"
-    }
-   ],
-   "sources": [
-    {
-     "source": "himalayas",
-     "label": "Himalayas",
-     "url": "https://himalayas.app/companies/airalo/jobs/training-specialist?utm_source=api"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
    "id": "7a1280ccb01f4f7d",
@@ -1142,72 +1080,6 @@
    "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
-   "id": "8c17287a879011e8",
-   "ids": [
-    "8c17287a879011e8"
-   ],
-   "title": "EU Affairs Manager",
-   "company": "CATF - Clean Air Task Force",
-   "location": "Brussels, Belgium",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "unknown",
-   "postedAt": "2026-10-23",
-   "deadline": "2026-11-24",
-   "experience": "3 - 4 Years Experience, 5 Years+ Experience",
-   "minYears": 3,
-   "seniority": "mid",
-   "salary": "€ 90,661 - € 108,793 per year",
-   "area": "projects",
-   "areas": [
-    "projects"
-   ],
-   "score": 72,
-   "parts": {
-    "relevance": 30,
-    "experience": 5,
-    "workMode": 15,
-    "level": 8,
-    "location": 9,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Projekti in koordinacija«"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (3 - 4 Years Experience, 5 Years+ Experience) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "warn",
-     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    },
-    {
-     "kind": "fit",
-     "text": "Mednarodna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "eurobrussels",
-     "label": "EuroBrussels",
-     "url": "https://www.eurobrussels.com/job_display/298149/EU_Affairs_Manager_CATF_Clean_Air_Task_Force_Brussels_Belgium"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
-  },
-  {
    "id": "6f9c47af6203565d",
    "ids": [
     "6f9c47af6203565d"
@@ -1955,6 +1827,60 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
+   "id": "55d14ae02e9a69fc",
+   "ids": [
+    "55d14ae02e9a69fc"
+   ],
+   "title": "SVETOVALNI DELAVEC - M/Ž",
+   "company": "OSNOVNA ŠOLA PRESKA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-08",
+   "deadline": "2026-12-18",
+   "experience": "1 leto",
+   "minYears": 1,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (1 leto) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514819/#/pdm/3514819"
+    }
+   ],
+   "firstSeenAt": "2026-12-08T20:45:44.299Z"
+  },
+  {
    "id": "c6eab2632ad8dc79",
    "ids": [
     "c6eab2632ad8dc79"
@@ -2582,64 +2508,6 @@
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
-   "id": "21413feb48366d3f",
-   "ids": [
-    "21413feb48366d3f"
-   ],
-   "title": "Svetovalec za specializacije in javna pooblastila",
-   "company": "ZBORNICA ZDRAVSTVENE IN BABIŠKE NEGE SLOVENIJE - ZVEZA STROKOVNIH DRUŠTEV MEDICINSKIH SESTER, BABIC IN ZDRAVSTVENIH TEHNIKOV SLOVENIJE",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-30",
-   "deadline": "2026-12-07",
-   "experience": "1+ do 3 leta",
-   "minYears": 1,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 65,
-   "parts": {
-    "relevance": 24,
-    "experience": 7,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (1+ do 3 leta) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "mojedelo",
-     "label": "MojeDelo",
-     "url": "https://www.mojedelo.com/job-ad/svetovalec-za-specializacije-in-javna-pooblastila/569815a9-b50f-4b9f-908c-7a5ccce3cd5d"
-    }
-   ],
-   "firstSeenAt": "2026-11-30T21:37:58.976Z"
-  },
-  {
    "id": "aa921830db45ac9f",
    "ids": [
     "aa921830db45ac9f"
@@ -3251,6 +3119,77 @@
     }
    ],
    "firstSeenAt": "2026-11-30T21:37:58.976Z"
+  },
+  {
+   "id": "bf593cf637df022c",
+   "ids": [
+    "bf593cf637df022c"
+   ],
+   "title": "SAMOSTOJNI SVETOVALEC I – OBMOČNA SLUŽBA LJUBLJANA, URAD ZA DELO LJUBLJANA - M/Ž",
+   "company": "ZAVOD REPUBLIKE SLOVENIJE ZA ZAPOSLOVANJE",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-08",
+   "deadline": "2026-12-23",
+   "experience": "3 leta",
+   "minYears": 3,
+   "seniority": "mid",
+   "salary": null,
+   "area": "ld",
+   "areas": [
+    "ld",
+    "counselling"
+   ],
+   "score": 61,
+   "parts": {
+    "relevance": 28,
+    "experience": 7,
+    "workMode": 4,
+    "level": 13,
+    "location": 7,
+    "organisation": 7,
+    "penalty": -5
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: andragogika"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (3 leta) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "warn",
+     "text": "Zahteva nemščino"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    },
+    {
+     "kind": "fit",
+     "text": "Tematika: vseživljenjsko učenje"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514911/#/pdm/3514911"
+    }
+   ],
+   "firstSeenAt": "2026-12-08T20:45:44.299Z"
   },
   {
    "id": "480126681b57b1be",
@@ -3973,6 +3912,60 @@
    "firstSeenAt": "2026-11-24T18:30:36.237Z"
   },
   {
+   "id": "d7d93a5844838f82",
+   "ids": [
+    "d7d93a5844838f82"
+   ],
+   "title": "D057019 STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI VII/2-III V SLUŽBI ZA KOMUNICIRANJE - M/Ž",
+   "company": "UNIVERZA NA PRIMORSKEM UNIVERSITA DEL LITORALE",
+   "location": "KOPER",
+   "locationClass": "coast",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-08",
+   "deadline": null,
+   "experience": null,
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 57,
+   "parts": {
+    "relevance": 24,
+    "experience": 6,
+    "workMode": 4,
+    "level": 10,
+    "location": 8,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Koper ali Izola"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514696/#/pdm/3514696"
+    }
+   ],
+   "firstSeenAt": "2026-12-08T20:45:44.299Z"
+  },
+  {
    "id": "5bdfb27b43a6f53b",
    "ids": [
     "5bdfb27b43a6f53b"
@@ -4310,68 +4303,6 @@
    "firstSeenAt": "2026-11-23T20:28:21.158Z"
   },
   {
-   "id": "99a5937d9ea2781b",
-   "ids": [
-    "99a5937d9ea2781b"
-   ],
-   "title": "Expert Talent Pool, Agents and Reinforcement Learning",
-   "company": "Clera",
-   "location": "Worldwide",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "unknown",
-   "postedAt": "2026-11-20",
-   "deadline": null,
-   "experience": "Senior",
-   "minYears": 5,
-   "seniority": "mid",
-   "salary": "80–200 USD/hour",
-   "area": "ld",
-   "areas": [
-    "ld"
-   ],
-   "score": 54,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 15,
-    "level": 3,
-    "location": 9,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Izobraževanje in razvoj zaposlenih (L&D)«"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "warn",
-     "text": "Zahteva 5+ let izkušenj"
-    },
-    {
-     "kind": "warn",
-     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    }
-   ],
-   "sources": [
-    {
-     "source": "himalayas",
-     "label": "Himalayas",
-     "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-agents-and-reinforcement-learning-5866356135?utm_source=api"
-    }
-   ],
-   "firstSeenAt": "2026-11-20T17:09:49.786Z"
-  },
-  {
    "id": "5b026f6abea618e7",
    "ids": [
     "5b026f6abea618e7"
@@ -4429,6 +4360,64 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "4a5d942ce705415e",
+   "ids": [
+    "4a5d942ce705415e"
+   ],
+   "title": "VIŠJI SVETOVALEC PODROČJA III, ŠIFRA DM I017229 V ODDELKU ZA PROJEKTE DM 9315 - M/Ž",
+   "company": "Javni štipendijski, razvojni, invalidski in preživninski sklad Republike Slovenije",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-08",
+   "deadline": "2026-12-23",
+   "experience": "2 leti",
+   "minYears": 2,
+   "seniority": "junior",
+   "salary": "2.332,62 EUR bruto mesečno",
+   "area": "ld",
+   "areas": [
+    "ld"
+   ],
+   "score": 49,
+   "parts": {
+    "relevance": 24,
+    "experience": 3,
+    "workMode": 4,
+    "level": 8,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Izobraževanje in razvoj zaposlenih (L&D)«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3514725/#/pdm/3514725"
+    }
+   ],
+   "firstSeenAt": "2026-12-08T20:45:44.299Z"
   },
   {
    "id": "f0459c9635ee3857",
