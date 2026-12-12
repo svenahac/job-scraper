@@ -1,77 +1,77 @@
 {
- "generatedAt": "2026-12-11T13:12:30.007Z",
+ "generatedAt": "2026-12-12T13:08:15.520Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3477,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 3233,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 389,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 376,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 171,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 173,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 88,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 116,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 126,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 122,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "eucareers",
    "label": "EU Careers",
-   "ok": false,
-   "count": 0,
-   "lastOkAt": "2026-12-10T10:59:07.471Z",
-   "error": "GET https://eu-careers.europa.eu/jobs_en?page=4 failed: 429 Too Many Requests"
+   "ok": true,
+   "count": 134,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
+   "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 90,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 88,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 24,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 25,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 68,
-   "lastOkAt": "2026-12-11T13:12:30.007Z",
+   "count": 65,
+   "lastOkAt": "2026-12-12T13:08:15.520Z",
    "error": null
   }
  ],
@@ -1454,68 +1454,6 @@
    "firstSeenAt": "2026-12-07T22:04:01.428Z"
   },
   {
-   "id": "fbbadd91a598b849",
-   "ids": [
-    "fbbadd91a598b849"
-   ],
-   "title": "KOORDINATOR VII/2 -  V PROJEKTNI PISARNI - M/Ž",
-   "company": "Univerzitetna psihiatrična klinika Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-03",
-   "deadline": "2026-12-11",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "projects",
-   "areas": [
-    "projects"
-   ],
-   "score": 71,
-   "parts": {
-    "relevance": 30,
-    "experience": 7,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Projekti in koordinacija«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ujema se s tvojimi izkušnjami: koordinacija projektov"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512954/#/pdm/3512954"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T17:00:16.101Z"
-  },
-  {
    "id": "61f07b8e73526951",
    "ids": [
     "61f07b8e73526951"
@@ -1885,6 +1823,80 @@
    "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
+   "id": "6efe9857824ede48",
+   "ids": [
+    "6efe9857824ede48"
+   ],
+   "title": "Scripting and Automation Subject Matter/Knowledge Management Expert",
+   "company": "EUROPEAN DYNAMICS",
+   "location": "Europe (27 countries incl. Slovenia)",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-11",
+   "deadline": null,
+   "experience": "Senior",
+   "minYears": 6,
+   "seniority": "senior",
+   "salary": null,
+   "area": "related",
+   "areas": [
+    "related"
+   ],
+   "score": 68,
+   "parts": {
+    "relevance": 28,
+    "experience": 9,
+    "workMode": 15,
+    "level": 0,
+    "location": 9,
+    "organisation": 7,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Druge sorodne pozicije«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: LMS, e-učenje"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "warn",
+     "text": "Zahteva 6+ let izkušenj"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    },
+    {
+     "kind": "fit",
+     "text": "Tematika: mednarodno okolje"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/european-dynamics/jobs/scripting-and-automation-subject-matter-knowledge-management-expert?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-12-12T13:08:15.520Z"
+  },
+  {
    "id": "6a6b3fe0970eba5b",
    "ids": [
     "6a6b3fe0970eba5b"
@@ -2175,64 +2187,6 @@
     }
    ],
    "firstSeenAt": "2026-12-08T20:45:44.299Z"
-  },
-  {
-   "id": "2998103908283145",
-   "ids": [
-    "2998103908283145"
-   ],
-   "title": "VIŠJI SODELAVEC II V PROJEKTNI PISARNI - M/Ž",
-   "company": "Univerzitetna psihiatrična klinika Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-03",
-   "deadline": "2026-12-11",
-   "experience": "2 leti",
-   "minYears": 2,
-   "seniority": "junior",
-   "salary": null,
-   "area": "projects",
-   "areas": [
-    "projects"
-   ],
-   "score": 67,
-   "parts": {
-    "relevance": 30,
-    "experience": 5,
-    "workMode": 4,
-    "level": 13,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Projekti in koordinacija«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3512956/#/pdm/3512956"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T17:00:16.101Z"
   },
   {
    "id": "ba8cd11af42e87cf",
@@ -2740,83 +2694,26 @@
    "firstSeenAt": "2026-11-30T21:37:58.976Z"
   },
   {
-   "id": "56e7bc9a685ae530",
-   "ids": [
-    "56e7bc9a685ae530"
-   ],
-   "title": "Izvršni poslovni asistent za projekte in AI",
-   "company": "Ham d.o.o.",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-11-12",
-   "deadline": "2026-12-11",
-   "experience": "5+ do 10 let",
-   "minYears": 5,
-   "seniority": "junior",
-   "salary": null,
-   "area": "projects",
-   "areas": [
-    "projects"
-   ],
-   "score": 64,
-   "parts": {
-    "relevance": 30,
-    "experience": 5,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Projekti in koordinacija«"
-    },
-    {
-     "kind": "fit",
-     "text": "Začetna / junior pozicija"
-    },
-    {
-     "kind": "warn",
-     "text": "Zahteva 5+ let izkušenj"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    }
-   ],
-   "sources": [
-    {
-     "source": "mojedelo",
-     "label": "MojeDelo",
-     "url": "https://www.mojedelo.com/job-ad/izvrsni-poslovni-asistent-za-projekte-in-ai/8a11137b-b7d5-45c3-b4b2-1d649be1aed8"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
-  },
-  {
    "id": "784c297d61f7798b",
    "ids": [
-    "784c297d61f7798b"
+    "784c297d61f7798b",
+    "255e28fa103aeb68"
    ],
-   "title": "KOORDINATOR VII/2 (E097118) ZA POTREBE OI, ODDELEK ZA RAZISKOVANJE IN IZOBRAŽEVANJE - M/Ž",
-   "company": "ONKOLOŠKI INŠTITUT LJUBLJANA",
-   "location": "LJUBLJANA",
+   "title": "Koordinator VII/2 (E097118), oddelek za raziskovanje in izobraževanje, m/ž",
+   "company": "Onkološki inštitut Ljubljana",
+   "location": "Ljubljana",
    "locationClass": "ljubljana",
    "workMode": "onsite",
    "employmentType": "fixed-term",
    "postedAt": "2026-12-11",
    "deadline": "2026-12-20",
-   "experience": "ni zahtevano",
+   "experience": "Ni pomembno",
    "minYears": 0,
    "seniority": "junior",
    "salary": null,
-   "area": "projects",
+   "area": "ld",
    "areas": [
-    "projects"
+    "ld"
    ],
    "score": 63,
    "parts": {
@@ -2831,11 +2728,11 @@
    "reasons": [
     {
      "kind": "fit",
-     "text": "Delo spada na področje »Projekti in koordinacija«"
+     "text": "Delo spada na področje »Izobraževanje in razvoj zaposlenih (L&D)«"
     },
     {
      "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+     "text": "Zahtevane izkušnje (Ni pomembno) ustrezajo tvojemu profilu"
     },
     {
      "kind": "fit",
@@ -2847,6 +2744,11 @@
     }
    ],
    "sources": [
+    {
+     "source": "mojedelo",
+     "label": "MojeDelo",
+     "url": "https://www.mojedelo.com/job-ad/koordinator-vii-2-e097118-oddelek-za-raziskovanje-in-izobrazevanje-m-z/7bbf0727-981e-4690-8400-290586b3ea3d"
+    },
     {
      "source": "zrsz",
      "label": "Zavod RS za zaposlovanje",
@@ -3367,68 +3269,6 @@
     }
    ],
    "firstSeenAt": "2026-12-04T17:17:29.227Z"
-  },
-  {
-   "id": "393878f2612c505e",
-   "ids": [
-    "393878f2612c505e"
-   ],
-   "title": "SOCIALNI PEDAGOG - M/Ž",
-   "company": "RKS - ZVEZA ZDRUŽENJ; ZDRAVILIŠČE RKS DEBELI RTIČ",
-   "location": "KOPER",
-   "locationClass": "coast",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-01",
-   "deadline": "2026-12-11",
-   "experience": "3 leta",
-   "minYears": 3,
-   "seniority": "mid",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 62,
-   "parts": {
-    "relevance": 35,
-    "experience": 5,
-    "workMode": 4,
-    "level": 13,
-    "location": 5,
-    "organisation": 5,
-    "penalty": -5
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (3 leta) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Koper ali Izola"
-    },
-    {
-     "kind": "warn",
-     "text": "Zahteva italijanščino"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3511413/#/pdm/3511413"
-    }
-   ],
-   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "20941e9a4b8fc349",
@@ -4798,7 +4638,6 @@
   {
    "id": "f431e0e8c0e858bd",
    "ids": [
-    "70218f433a26bb66",
     "f431e0e8c0e858bd"
    ],
    "title": "Strokovni delavec v zaposlitveni rehabilitaciji m/ž",
@@ -4854,11 +4693,6 @@
      "source": "optius",
      "label": "Optius",
      "url": "https://www.optius.com/iskalci/prosta-delovna-mesta/strokovni-delavec-v-zaposlitveni-rehabilitaciji-mz-967937-967937/"
-    },
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509309/#/pdm/3509309"
     }
    ],
    "firstSeenAt": "2026-11-24T18:30:36.237Z"
