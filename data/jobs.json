@@ -1,78 +1,78 @@
 {
- "generatedAt": "2026-12-17T17:00:19.267Z",
+ "generatedAt": "2026-12-18T17:00:43.435Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
-   "ok": true,
-   "count": 3519,
+   "ok": false,
+   "count": 0,
    "lastOkAt": "2026-12-17T17:00:19.267Z",
-   "error": null
+   "error": "terminated"
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 355,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 360,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 175,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 177,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 119,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 111,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 122,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 120,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "eucareers",
    "label": "EU Careers",
    "ok": true,
-   "count": 136,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 132,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 89,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 95,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 34,
-   "lastOkAt": "2026-12-17T17:00:19.267Z",
+   "count": 37,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
-   "ok": false,
-   "count": 0,
-   "lastOkAt": "2026-12-16T19:04:44.421Z",
-   "error": "POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed: 400 Bad Request"
+   "ok": true,
+   "count": 120,
+   "lastOkAt": "2026-12-18T17:00:43.435Z",
+   "error": null
   }
  ],
  "areas": [
