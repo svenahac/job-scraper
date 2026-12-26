@@ -1,45 +1,45 @@
 {
- "generatedAt": "2026-12-25T17:00:37.539Z",
+ "generatedAt": "2026-12-26T17:00:36.055Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 3081,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "count": 2858,
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 324,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "count": 318,
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 171,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "count": 168,
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 116,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "count": 106,
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 94,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "count": 91,
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
@@ -47,7 +47,7 @@
    "label": "EU Careers",
    "ok": true,
    "count": 131,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
@@ -55,7 +55,7 @@
    "label": "EuroBrussels",
    "ok": true,
    "count": 104,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   },
   {
@@ -70,8 +70,8 @@
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 69,
-   "lastOkAt": "2026-12-25T17:00:37.539Z",
+   "count": 60,
+   "lastOkAt": "2026-12-26T17:00:36.055Z",
    "error": null
   }
  ],
@@ -438,8 +438,7 @@
   {
    "id": "cb9919fdde634289",
    "ids": [
-    "cb9919fdde634289",
-    "f353efa277e9c62c"
+    "cb9919fdde634289"
    ],
    "title": "Socialni delavec – delo z osebami s psihično motnjo (m/ž)",
    "company": "Univerzitetna psihiatrična klinika Ljubljana ",
@@ -452,7 +451,7 @@
    "experience": "Ni pomembno",
    "minYears": 0,
    "seniority": "junior",
-   "salary": "2.353,61 EUR bruto mesečno",
+   "salary": null,
    "area": "counselling",
    "areas": [
     "counselling"
@@ -494,11 +493,6 @@
      "source": "mojedelo",
      "label": "MojeDelo",
      "url": "https://www.mojedelo.com/job-ad/socialni-delavec-delo-z-osebami-s-psihicno-motnjo-m-z/c62ab75b-23d3-4793-a7d1-bdf85471536e"
-    },
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3515872/#/pdm/3515872"
     }
    ],
    "firstSeenAt": "2026-12-10T10:59:07.471Z"
@@ -3902,60 +3896,6 @@
     }
    ],
    "firstSeenAt": "2026-12-19T17:00:31.052Z"
-  },
-  {
-   "id": "718c1a2568bca2e2",
-   "ids": [
-    "718c1a2568bca2e2"
-   ],
-   "title": "STROKOVNI DELAVEC/DELAVKA V PROJEKTU PREHOD MLADIH + - M/Ž",
-   "company": "CENTERKONTURA DRUŽBA ZA SVETOVANJE, SOCIALNI RAZVOJ, USPOSABLJANJE IN ZALOŽNIŠTVO, D.O.O., LJUBLJANA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-11",
-   "deadline": "2026-12-25",
-   "experience": "1 leto",
-   "minYears": 1,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 58,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (1 leto) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3516244/#/pdm/3516244"
-    }
-   ],
-   "firstSeenAt": "2026-12-11T13:12:30.007Z"
   },
   {
    "id": "d4c27a660c0af8ac",
