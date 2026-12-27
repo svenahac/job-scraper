@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-26T17:00:36.055Z",
+ "generatedAt": "2026-12-27T17:00:27.995Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 2858,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "count": 2691,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 318,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "count": 304,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 168,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "count": 161,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 106,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "count": 116,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "label": "Himalayas",
    "ok": true,
    "count": 91,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
@@ -47,31 +47,31 @@
    "label": "EU Careers",
    "ok": true,
    "count": 131,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 104,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "count": 102,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
-   "ok": false,
-   "count": 0,
-   "lastOkAt": "2026-12-24T17:00:30.681Z",
-   "error": "GET https://jobs.rapporteur.com/wp-json/wp/v2/jobs?per_page=100&_embed=wp:term&_fields=id,date_gmt,link,title,content,_links,_embedded failed: 520 <none>"
+   "ok": true,
+   "count": 39,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
+   "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 60,
-   "lastOkAt": "2026-12-26T17:00:36.055Z",
+   "count": 65,
+   "lastOkAt": "2026-12-27T17:00:27.995Z",
    "error": null
   }
  ],
@@ -434,68 +434,6 @@
     }
    ],
    "firstSeenAt": "2026-12-13T11:46:49.762Z"
-  },
-  {
-   "id": "cb9919fdde634289",
-   "ids": [
-    "cb9919fdde634289"
-   ],
-   "title": "Socialni delavec – delo z osebami s psihično motnjo (m/ž)",
-   "company": "Univerzitetna psihiatrična klinika Ljubljana ",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-10",
-   "deadline": "2026-12-26",
-   "experience": "Ni pomembno",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 76,
-   "parts": {
-    "relevance": 35,
-    "experience": 5,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 7,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (Ni pomembno) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    },
-    {
-     "kind": "fit",
-     "text": "Tematika: socialno vključevanje"
-    }
-   ],
-   "sources": [
-    {
-     "source": "mojedelo",
-     "label": "MojeDelo",
-     "url": "https://www.mojedelo.com/job-ad/socialni-delavec-delo-z-osebami-s-psihicno-motnjo-m-z/c62ab75b-23d3-4793-a7d1-bdf85471536e"
-    }
-   ],
-   "firstSeenAt": "2026-12-10T10:59:07.471Z"
   },
   {
    "id": "ab5c731c0d870d98",
@@ -2769,64 +2707,6 @@
    "firstSeenAt": "2026-12-19T17:00:31.052Z"
   },
   {
-   "id": "03fbf560f5863395",
-   "ids": [
-    "03fbf560f5863395"
-   ],
-   "title": "STROKOVNI/A SODELAVEC/KA V DCA - M/Ž",
-   "company": "MESTNA ZVEZA UPOKOJENCEV LJUBLJANA, OSREDNJESLOVENSKA POKRAJINSKA ZVEZA DRUŠTEV UPOKOJENCEV",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-14",
-   "deadline": "2026-12-26",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 63,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3508514/#/pdm/3508514"
-    }
-   ],
-   "firstSeenAt": "2026-12-15T16:52:11.583Z"
-  },
-  {
    "id": "6a23d0cbedf9a177",
    "ids": [
     "6a23d0cbedf9a177"
@@ -3554,60 +3434,6 @@
    "firstSeenAt": "2026-12-23T17:00:25.659Z"
   },
   {
-   "id": "ddf569f5cd9b8309",
-   "ids": [
-    "ddf569f5cd9b8309"
-   ],
-   "title": "Ekspert izobraževanja in usposabljanja (d/ž/m) / Training & Learning Operations Expert (d/f/m)",
-   "company": "Lek, a Sandoz company",
-   "location": "Ljubljana, Ljubljana, Slovenia",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "unknown",
-   "postedAt": "2026-12-01",
-   "deadline": null,
-   "experience": null,
-   "minYears": null,
-   "seniority": "mid",
-   "salary": null,
-   "area": "ld",
-   "areas": [
-    "ld"
-   ],
-   "score": 60,
-   "parts": {
-    "relevance": 35,
-    "experience": 6,
-    "workMode": 4,
-    "level": 5,
-    "location": 10,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
-    },
-    {
-     "kind": "warn",
-     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    }
-   ],
-   "sources": [
-    {
-     "source": "linkedin",
-     "label": "LinkedIn",
-     "url": "https://si.linkedin.com/jobs/view/ekspert-izobra%C5%BEevanja-in-usposabljanja-d-%C5%BE-m-training-learning-operations-expert-d-f-m-at-lek-a-sandoz-company-4496775761"
-    }
-   ],
-   "firstSeenAt": "2026-12-02T17:00:13.779Z"
-  },
-  {
    "id": "c458487ac0a8c33e",
    "ids": [
     "c458487ac0a8c33e"
@@ -4062,60 +3888,6 @@
     }
    ],
    "firstSeenAt": "2026-12-21T18:07:34.468Z"
-  },
-  {
-   "id": "8554a50e61d51daa",
-   "ids": [
-    "8554a50e61d51daa"
-   ],
-   "title": "STROKOVNI DELAVEC NA CSD II - M/Ž",
-   "company": "Center za socialno delo Južna Primorska",
-   "location": "IZOLA",
-   "locationClass": "coast",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-12-18",
-   "deadline": "2026-12-26",
-   "experience": "9 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 54,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 4,
-    "level": 10,
-    "location": 8,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Koper ali Izola"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3518973/#/pdm/3518973"
-    }
-   ],
-   "firstSeenAt": "2026-12-19T17:00:31.052Z"
   },
   {
    "id": "5b026f6abea618e7",
