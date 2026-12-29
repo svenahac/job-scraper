@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-28T19:20:58.150Z",
+ "generatedAt": "2026-12-29T17:00:24.800Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 2857,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "count": 2955,
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 313,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "count": 312,
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
@@ -23,23 +23,23 @@
    "label": "Optius",
    "ok": true,
    "count": 158,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 99,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "count": 108,
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 90,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "count": 92,
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
@@ -47,15 +47,15 @@
    "label": "EU Careers",
    "ok": true,
    "count": 131,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 103,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "count": 104,
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
@@ -63,15 +63,15 @@
    "label": "Euractiv Jobs",
    "ok": true,
    "count": 40,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 54,
-   "lastOkAt": "2026-12-28T19:20:58.150Z",
+   "count": 50,
+   "lastOkAt": "2026-12-29T17:00:24.800Z",
    "error": null
   }
  ],
@@ -434,64 +434,6 @@
     }
    ],
    "firstSeenAt": "2026-12-13T11:46:49.762Z"
-  },
-  {
-   "id": "a322b71a0c6c6806",
-   "ids": [
-    "a322b71a0c6c6806"
-   ],
-   "title": "SOCIALNI DELAVEC III - PRIPAVNIK (E047069), ZA POTREBE SUPAS, SLUŽBA ZA SOCIALNE ZADEVE, M/Ž - M/Ž",
-   "company": "UNIVERZITETNI KLINIČNI CENTER LJUBLJANA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-18",
-   "deadline": "2026-12-28",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 74,
-   "parts": {
-    "relevance": 35,
-    "experience": 5,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3518833/#/pdm/3518833"
-    }
-   ],
-   "firstSeenAt": "2026-12-19T17:00:31.052Z"
   },
   {
    "id": "0fb9382e9504842f",
@@ -2010,6 +1952,60 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "eda470441fdef0e9",
+   "ids": [
+    "eda470441fdef0e9"
+   ],
+   "title": "SVETOVALNI DELAVEC - M/Ž",
+   "company": "SREDNJA ŠOLA ZA OBLIKOVANJE IN FOTOGRAFIJO LJUBLJANA",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-29",
+   "deadline": "2027-01-04",
+   "experience": "ni zahtevano",
+   "minYears": 0,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 67,
+   "parts": {
+    "relevance": 35,
+    "experience": 3,
+    "workMode": 4,
+    "level": 15,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3521217/#/pdm/3521217"
+    }
+   ],
+   "firstSeenAt": "2026-12-29T17:00:24.800Z"
   },
   {
    "id": "32da2f5eca1975ee",
@@ -3555,6 +3551,60 @@
    "firstSeenAt": "2026-12-23T17:00:25.659Z"
   },
   {
+   "id": "ec445629b9f89add",
+   "ids": [
+    "ec445629b9f89add"
+   ],
+   "title": "STROKOVNI DELAVEC S POSEBNIMI ZNANJI IN SPOSOBNOSTMI IV - M/Ž",
+   "company": "TMS; TEHNIŠKI MUZEJ BISTRA",
+   "location": "VRHNIKA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-29",
+   "deadline": null,
+   "experience": null,
+   "minYears": null,
+   "seniority": "unknown",
+   "salary": null,
+   "area": "institutions",
+   "areas": [
+    "institutions"
+   ],
+   "score": 59,
+   "parts": {
+    "relevance": 24,
+    "experience": 6,
+    "workMode": 4,
+    "level": 10,
+    "location": 10,
+    "organisation": 5,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    },
+    {
+     "kind": "fit",
+     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3485125/#/pdm/3485125"
+    }
+   ],
+   "firstSeenAt": "2026-12-29T17:00:24.800Z"
+  },
+  {
    "id": "c458487ac0a8c33e",
    "ids": [
     "c458487ac0a8c33e"
@@ -3901,6 +3951,114 @@
     }
    ],
    "firstSeenAt": "2026-12-23T17:00:25.659Z"
+  },
+  {
+   "id": "018794f295d6e7e9",
+   "ids": [
+    "018794f295d6e7e9"
+   ],
+   "title": "STROKOVNI DELAVEC V RAZVOJNEM SOCIALNOVARSTVENEM PROGRAMU - M/Ž",
+   "company": "ZDRUŽENJE GLUHOSLEPIH SLOVENIJE DLAN",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "part-time",
+   "postedAt": "2026-12-29",
+   "deadline": "2027-01-08",
+   "experience": "2 leti",
+   "minYears": 2,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 56,
+   "parts": {
+    "relevance": 24,
+    "experience": 5,
+    "workMode": 4,
+    "level": 13,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3521350/#/pdm/3521350"
+    }
+   ],
+   "firstSeenAt": "2026-12-29T17:00:24.800Z"
+  },
+  {
+   "id": "31c5e7ca578a97a1",
+   "ids": [
+    "31c5e7ca578a97a1"
+   ],
+   "title": "STROKOVNI DELAVEC V JAVNEM SOCIALNOVARSTVENEM PROGRAMU - M/Ž",
+   "company": "ZDRUŽENJE GLUHOSLEPIH SLOVENIJE DLAN",
+   "location": "LJUBLJANA",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "fixed-term",
+   "postedAt": "2026-12-29",
+   "deadline": "2027-01-12",
+   "experience": "2 leti",
+   "minYears": 2,
+   "seniority": "junior",
+   "salary": null,
+   "area": "counselling",
+   "areas": [
+    "counselling"
+   ],
+   "score": 56,
+   "parts": {
+    "relevance": 24,
+    "experience": 5,
+    "workMode": 4,
+    "level": 13,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Svetovalno in socialno delo«"
+    },
+    {
+     "kind": "fit",
+     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3521319/#/pdm/3521319"
+    }
+   ],
+   "firstSeenAt": "2026-12-29T17:00:24.800Z"
   },
   {
    "id": "f6313d1283bc5fd8",
@@ -4377,6 +4535,64 @@
     }
    ],
    "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
+   "id": "d5f6ea70a57152d8",
+   "ids": [
+    "d5f6ea70a57152d8"
+   ],
+   "title": "VIŠJI SVETOVALEC - M/Ž",
+   "company": "OBČINA LOGATEC",
+   "location": "LOGATEC",
+   "locationClass": "ljubljana",
+   "workMode": "onsite",
+   "employmentType": "permanent",
+   "postedAt": "2026-12-29",
+   "deadline": "2027-01-14",
+   "experience": "5 let",
+   "minYears": 5,
+   "seniority": "mid",
+   "salary": null,
+   "area": "projects",
+   "areas": [
+    "projects"
+   ],
+   "score": 44,
+   "parts": {
+    "relevance": 24,
+    "experience": 3,
+    "workMode": 4,
+    "level": 3,
+    "location": 10,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Delo spada na področje »Projekti in koordinacija«"
+    },
+    {
+     "kind": "warn",
+     "text": "Zahteva 5+ let izkušenj"
+    },
+    {
+     "kind": "warn",
+     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
+    },
+    {
+     "kind": "fit",
+     "text": "Ljubljana z okolico"
+    }
+   ],
+   "sources": [
+    {
+     "source": "zrsz",
+     "label": "Zavod RS za zaposlovanje",
+     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3521429/#/pdm/3521429"
+    }
+   ],
+   "firstSeenAt": "2026-12-29T17:00:24.800Z"
   },
   {
    "id": "058b393d5e9afee5",
