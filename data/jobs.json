@@ -1,45 +1,45 @@
 {
- "generatedAt": "2026-12-29T17:00:24.800Z",
+ "generatedAt": "2026-12-30T17:30:33.109Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 2955,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 2860,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 312,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 322,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 158,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 157,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
    "ok": true,
-   "count": 108,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 105,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 92,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 75,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
@@ -47,31 +47,31 @@
    "label": "EU Careers",
    "ok": true,
    "count": 131,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 104,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 105,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 40,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 39,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 50,
-   "lastOkAt": "2026-12-29T17:00:24.800Z",
+   "count": 46,
+   "lastOkAt": "2026-12-30T17:30:33.109Z",
    "error": null
   }
  ],
@@ -1400,64 +1400,6 @@
    "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
-   "id": "1415da0ec19b4709",
-   "ids": [
-    "1415da0ec19b4709"
-   ],
-   "title": "DIPLOMIRAN SOCIALNI DELAVEC - M/Ž",
-   "company": "Skupaj vitalni zavod za socialnovarstvene storitve Koper",
-   "location": "KOPER",
-   "locationClass": "coast",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-14",
-   "deadline": "2026-12-29",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 70,
-   "parts": {
-    "relevance": 35,
-    "experience": 3,
-    "workMode": 4,
-    "level": 15,
-    "location": 8,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Koper ali Izola"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509897/#/pdm/3509897"
-    }
-   ],
-   "firstSeenAt": "2026-12-14T11:22:04.310Z"
-  },
-  {
    "id": "374b43525a18d068",
    "ids": [
     "374b43525a18d068"
@@ -2357,118 +2299,6 @@
    "firstSeenAt": "2026-12-16T15:12:39.966Z"
   },
   {
-   "id": "c4b955c7151db4ec",
-   "ids": [
-    "c4b955c7151db4ec"
-   ],
-   "title": "SVETOVALNI DELAVEC - M/Ž",
-   "company": "VZGOJNO IZOBRAŽEVALNI ZAVOD VRTEC MAVRICA IZOLA ENTE PUBBLICO DI EDUCAZIONE ED ISTRUZIONE ASILO &quot;MAVRICA&quot; ISOLA",
-   "location": "IZOLA",
-   "locationClass": "coast",
-   "workMode": "onsite",
-   "employmentType": "part-time",
-   "postedAt": "2026-12-23",
-   "deadline": "2026-12-29",
-   "experience": "3 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 65,
-   "parts": {
-    "relevance": 35,
-    "experience": 3,
-    "workMode": 4,
-    "level": 10,
-    "location": 8,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Koper ali Izola"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3520412/#/pdm/3520412"
-    }
-   ],
-   "firstSeenAt": "2026-12-23T17:00:25.659Z"
-  },
-  {
-   "id": "2201c31588c089fe",
-   "ids": [
-    "2201c31588c089fe"
-   ],
-   "title": "SAMOSTOJNI STROKOVNI DELAVEC VII/1 V REFERATU ZA ŠTUDIJSKE IN ŠTUDENTSKE ZADEVE - M/Ž",
-   "company": "FAKULTETA ZA ZDRAVSTVO ANGELE BOŠKIN",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-12-21",
-   "deadline": "2026-12-29",
-   "experience": "1 leto",
-   "minYears": 1,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 65,
-   "parts": {
-    "relevance": 24,
-    "experience": 7,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (1 leto) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3519201/#/pdm/3519201"
-    }
-   ],
-   "firstSeenAt": "2026-12-21T18:07:34.468Z"
-  },
-  {
    "id": "a38e1c652ad1e993",
    "ids": [
     "a38e1c652ad1e993"
@@ -3154,61 +2984,6 @@
    "firstSeenAt": "2026-12-21T18:07:34.468Z"
   },
   {
-   "id": "3f803cd643c377b8",
-   "ids": [
-    "3f803cd643c377b8"
-   ],
-   "title": "STROKOVNI DELAVEC NA CSD I - ENOTA VIČ-RUDNIK - M/Ž",
-   "company": "Center za socialno delo Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-21",
-   "deadline": "2026-12-29",
-   "experience": "6 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling",
-    "institutions"
-   ],
-   "score": 62,
-   "parts": {
-    "relevance": 28,
-    "experience": 5,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3519364/#/pdm/3519364"
-    }
-   ],
-   "firstSeenAt": "2026-12-21T18:07:34.468Z"
-  },
-  {
    "id": "1aee30b4803a2478",
    "ids": [
     "1aee30b4803a2478"
@@ -3262,64 +3037,6 @@
     }
    ],
    "firstSeenAt": "2026-12-19T17:00:31.052Z"
-  },
-  {
-   "id": "937360882d8de104",
-   "ids": [
-    "937360882d8de104"
-   ],
-   "title": "Zdr. administrativni sodelavec V (I) E045020 na Inštitutu za patologijo - 2 delovni mesti",
-   "company": "Medicinska fakulteta",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "unknown",
-   "postedAt": "2026-12-22",
-   "deadline": "2026-12-29",
-   "experience": "1+ do 3 leta",
-   "minYears": 1,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 61,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (1+ do 3 leta) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "mojedelo",
-     "label": "MojeDelo",
-     "url": "https://www.mojedelo.com/job-ad/zdr-administrativni-sodelavec-v-i-e045020-na-institutu-za-patologijo-2-delovni-mesti/2af98314-6138-4552-9450-55c53a4e38d1"
-    }
-   ],
-   "firstSeenAt": "2026-12-22T17:00:24.896Z"
   },
   {
    "id": "9e05f30d60f47f69",
@@ -3378,64 +3095,6 @@
     }
    ],
    "firstSeenAt": "2026-12-16T15:12:39.966Z"
-  },
-  {
-   "id": "2035e00b7f1ea45e",
-   "ids": [
-    "2035e00b7f1ea45e"
-   ],
-   "title": "STROKOVNI DELAVEC V VISOKOŠOLSKI DEJAVNOSTI V-I, ŠIFRA DM: D055009, TAJNIŠTVO, PISARNA NVI - M/Ž",
-   "company": "UNIVERZA V LJUBLJANI, VETERINARSKA FAKULTETA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-12-15",
-   "deadline": "2026-12-29",
-   "experience": "ni zahtevano",
-   "minYears": 0,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 61,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 4,
-    "level": 15,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (ni zahtevano) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3517535/#/pdm/3517535"
-    }
-   ],
-   "firstSeenAt": "2026-12-15T16:52:11.583Z"
   },
   {
    "id": "bf0628403c19542c",
@@ -3654,64 +3313,6 @@
      "source": "zrsz",
      "label": "Zavod RS za zaposlovanje",
      "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3519918/#/pdm/3519918"
-    }
-   ],
-   "firstSeenAt": "2026-12-22T17:00:24.896Z"
-  },
-  {
-   "id": "b9d85fea21c9d860",
-   "ids": [
-    "b9d85fea21c9d860"
-   ],
-   "title": "ZDR. ADMINISTRATIVNI SODELAVEC V (I) E045020 NA INŠTITUTU ZA PATOLOGIJO NA UL MEDICINSKI FAKULTETI - M/Ž",
-   "company": "UNIVERZA V LJUBLJANI, MEDICINSKA FAKULTETA",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-22",
-   "deadline": "2026-12-29",
-   "experience": "2 leti",
-   "minYears": 2,
-   "seniority": "junior",
-   "salary": null,
-   "area": "institutions",
-   "areas": [
-    "institutions"
-   ],
-   "score": 59,
-   "parts": {
-    "relevance": 24,
-    "experience": 3,
-    "workMode": 4,
-    "level": 13,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Nevladne, kulturne in univerzitetne ustanove«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3508217/#/pdm/3508217"
     }
    ],
    "firstSeenAt": "2026-12-22T17:00:24.896Z"
