@@ -1,77 +1,77 @@
 {
- "generatedAt": "2026-12-31T17:00:26.083Z",
+ "generatedAt": "2027-01-01T17:00:19.397Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 2728,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 2404,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 312,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 289,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 159,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 144,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
-   "ok": true,
-   "count": 48,
+   "ok": false,
+   "count": 0,
    "lastOkAt": "2026-12-31T17:00:26.083Z",
-   "error": null
+   "error": "GET https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=learning%20specialist&location=Slovenia&f_TPR=r2592000&start=0 failed: 429 Too Many Requests"
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 61,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 63,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "eucareers",
    "label": "EU Careers",
    "ok": true,
-   "count": 130,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 129,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 103,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 95,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 39,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 35,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 44,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
+   "count": 43,
+   "lastOkAt": "2027-01-01T17:00:19.397Z",
    "error": null
   }
  ],
@@ -2401,61 +2401,6 @@
    "firstSeenAt": "2026-12-23T17:00:25.659Z"
   },
   {
-   "id": "e0454a87503831cc",
-   "ids": [
-    "e0454a87503831cc"
-   ],
-   "title": "STROKOVNI DELAVEC NA CSD II (ODDELEK ZA VARSTVO MLADOLETNIKOV) - ENOTA VIČ-RUDNIK - M/Ž",
-   "company": "Center za socialno delo Ljubljana",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-12-23",
-   "deadline": "2026-12-31",
-   "experience": "6 mes",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling",
-    "institutions"
-   ],
-   "score": 62,
-   "parts": {
-    "relevance": 28,
-    "experience": 5,
-    "workMode": 4,
-    "level": 10,
-    "location": 10,
-    "organisation": 5,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Izobraževalna, kulturna, javna ali nevladna organizacija"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3520640/#/pdm/3520640"
-    }
-   ],
-   "firstSeenAt": "2026-12-23T17:00:25.659Z"
-  },
-  {
    "id": "99687d1da303c84e",
    "ids": [
     "99687d1da303c84e"
@@ -3846,64 +3791,6 @@
     }
    ],
    "firstSeenAt": "2026-12-29T17:00:24.800Z"
-  },
-  {
-   "id": "058b393d5e9afee5",
-   "ids": [
-    "058b393d5e9afee5"
-   ],
-   "title": "Strokovni delavec v zaposlitveni rehabilitaciji - delovni terapevt (m/ž)",
-   "company": "Želva d.o.o.",
-   "location": "Ljubljana",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "permanent",
-   "postedAt": "2026-12-11",
-   "deadline": "2026-12-31",
-   "experience": "3+ do 5 let",
-   "minYears": 3,
-   "seniority": "mid",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 44,
-   "parts": {
-    "relevance": 12,
-    "experience": 3,
-    "workMode": 4,
-    "level": 13,
-    "location": 10,
-    "organisation": 2,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Vsebina dela se navezuje na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (3+ do 5 let) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    },
-    {
-     "kind": "fit",
-     "text": "Tematika: socialno vključevanje"
-    }
-   ],
-   "sources": [
-    {
-     "source": "mojedelo",
-     "label": "MojeDelo",
-     "url": "https://www.mojedelo.com/job-ad/strokovni-delavec-v-zaposlitveni-rehabilitaciji-delovni-terapevt-m-z/4814f15c-9b76-4972-84af-d71c23b055ff"
-    }
-   ],
-   "firstSeenAt": "2026-12-11T13:12:30.007Z"
   }
  ]
 }
