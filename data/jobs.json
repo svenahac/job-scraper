@@ -1,77 +1,77 @@
 {
- "generatedAt": "2027-01-01T17:00:19.397Z",
+ "generatedAt": "2027-01-02T17:00:21.619Z",
  "windowDays": 60,
  "sources": [
   {
    "name": "zrsz",
    "label": "Zavod RS za zaposlovanje",
    "ok": true,
-   "count": 2404,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 2216,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "mojedelo",
    "label": "MojeDelo",
    "ok": true,
-   "count": 289,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 272,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "optius",
    "label": "Optius",
    "ok": true,
-   "count": 144,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 140,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "linkedin",
    "label": "LinkedIn",
-   "ok": false,
-   "count": 0,
-   "lastOkAt": "2026-12-31T17:00:26.083Z",
-   "error": "GET https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=learning%20specialist&location=Slovenia&f_TPR=r2592000&start=0 failed: 429 Too Many Requests"
+   "ok": true,
+   "count": 22,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
+   "error": null
   },
   {
    "name": "himalayas",
    "label": "Himalayas",
    "ok": true,
-   "count": 63,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 65,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "eucareers",
    "label": "EU Careers",
    "ok": true,
-   "count": 129,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 128,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "eurobrussels",
    "label": "EuroBrussels",
    "ok": true,
-   "count": 95,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 92,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "euractiv",
    "label": "Euractiv Jobs",
    "ok": true,
-   "count": 35,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 34,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   },
   {
    "name": "eures",
    "label": "EURES",
    "ok": true,
-   "count": 43,
-   "lastOkAt": "2027-01-01T17:00:19.397Z",
+   "count": 50,
+   "lastOkAt": "2027-01-02T17:00:21.619Z",
    "error": null
   }
  ],
@@ -374,6 +374,68 @@
    "firstSeenAt": "2026-12-13T11:46:49.762Z"
   },
   {
+   "id": "979e3d915830742c",
+   "ids": [
+    "979e3d915830742c"
+   ],
+   "title": "Organisational Development Associate",
+   "company": "Canonical",
+   "location": "195 countries incl. Slovenia",
+   "locationClass": "remote",
+   "workMode": "remote",
+   "employmentType": "unknown",
+   "postedAt": "2026-12-29",
+   "deadline": null,
+   "experience": "Mid-level",
+   "minYears": null,
+   "seniority": "junior",
+   "salary": null,
+   "area": "related",
+   "areas": [
+    "related"
+   ],
+   "score": 74,
+   "parts": {
+    "relevance": 28,
+    "experience": 7,
+    "workMode": 15,
+    "level": 15,
+    "location": 9,
+    "organisation": 0,
+    "penalty": 0
+   },
+   "reasons": [
+    {
+     "kind": "fit",
+     "text": "Naziv ustreza področju »Druge sorodne pozicije«"
+    },
+    {
+     "kind": "fit",
+     "text": "Ujema se s tvojimi izkušnjami: razvoj zaposlenih"
+    },
+    {
+     "kind": "fit",
+     "text": "Delo na daljavo"
+    },
+    {
+     "kind": "fit",
+     "text": "Začetna / junior pozicija"
+    },
+    {
+     "kind": "fit",
+     "text": "Odprto za kandidate iz Slovenije"
+    }
+   ],
+   "sources": [
+    {
+     "source": "himalayas",
+     "label": "Himalayas",
+     "url": "https://himalayas.app/companies/canonical/jobs/organisational-development-associate?utm_source=api"
+    }
+   ],
+   "firstSeenAt": "2026-11-19T17:34:28.151Z"
+  },
+  {
    "id": "8ef1785b49d99437",
    "ids": [
     "8ef1785b49d99437"
@@ -600,68 +662,6 @@
     }
    ],
    "firstSeenAt": "2026-11-27T18:23:25.919Z"
-  },
-  {
-   "id": "979e3d915830742c",
-   "ids": [
-    "979e3d915830742c"
-   ],
-   "title": "Organisational Development Associate",
-   "company": "Canonical",
-   "location": "195 countries incl. Slovenia",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "unknown",
-   "postedAt": "2026-11-19",
-   "deadline": null,
-   "experience": "Entry-level",
-   "minYears": null,
-   "seniority": "junior",
-   "salary": null,
-   "area": "related",
-   "areas": [
-    "related"
-   ],
-   "score": 74,
-   "parts": {
-    "relevance": 28,
-    "experience": 7,
-    "workMode": 15,
-    "level": 15,
-    "location": 9,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Druge sorodne pozicije«"
-    },
-    {
-     "kind": "fit",
-     "text": "Ujema se s tvojimi izkušnjami: razvoj zaposlenih"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "fit",
-     "text": "Začetna / junior pozicija"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    }
-   ],
-   "sources": [
-    {
-     "source": "himalayas",
-     "label": "Himalayas",
-     "url": "https://himalayas.app/companies/canonical/jobs/organisational-development-associate?utm_source=api"
-    }
-   ],
-   "firstSeenAt": "2026-11-19T17:34:28.151Z"
   },
   {
    "id": "cfa3415ea27e3f6d",
@@ -1383,68 +1383,6 @@
     }
    ],
    "firstSeenAt": "2026-12-17T17:00:19.267Z"
-  },
-  {
-   "id": "1740391d2b84e64a",
-   "ids": [
-    "1740391d2b84e64a"
-   ],
-   "title": "L&D Evaluator - Training Expert",
-   "company": "Mercor",
-   "location": "107 countries incl. Slovenia",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "unknown",
-   "postedAt": "2026-12-01",
-   "deadline": null,
-   "experience": "Mid-level",
-   "minYears": 5,
-   "seniority": "mid",
-   "salary": "80–120 USD/hour",
-   "area": "ld",
-   "areas": [
-    "ld"
-   ],
-   "score": 69,
-   "parts": {
-    "relevance": 35,
-    "experience": 7,
-    "workMode": 15,
-    "level": 3,
-    "location": 9,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Naziv ustreza področju »Izobraževanje in razvoj zaposlenih (L&D)«"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "warn",
-     "text": "Zahteva 5+ let izkušenj"
-    },
-    {
-     "kind": "warn",
-     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    }
-   ],
-   "sources": [
-    {
-     "source": "himalayas",
-     "label": "Himalayas",
-     "url": "https://himalayas.app/companies/mercor/jobs/l-d-evaluator-training-expert?utm_source=api"
-    }
-   ],
-   "firstSeenAt": "2026-12-02T17:00:13.779Z"
   },
   {
    "id": "7c8c75ce7e244d0f",
@@ -3486,122 +3424,6 @@
     }
    ],
    "firstSeenAt": "2026-12-14T11:22:04.310Z"
-  },
-  {
-   "id": "7f0145c6df0f4e88",
-   "ids": [
-    "7f0145c6df0f4e88"
-   ],
-   "title": "STROKOVNI SODELAVEC - PROJEKTNI VODJA - M/Ž",
-   "company": "ŠENT - SLOVENSKO ZDRUŽENJE ZA DUŠEVNO ZDRAVJE",
-   "location": "LJUBLJANA",
-   "locationClass": "ljubljana",
-   "workMode": "onsite",
-   "employmentType": "fixed-term",
-   "postedAt": "2026-12-24",
-   "deadline": "2027-01-01",
-   "experience": "2 leti",
-   "minYears": 2,
-   "seniority": "junior",
-   "salary": null,
-   "area": "counselling",
-   "areas": [
-    "counselling"
-   ],
-   "score": 51,
-   "parts": {
-    "relevance": 24,
-    "experience": 5,
-    "workMode": 4,
-    "level": 8,
-    "location": 10,
-    "organisation": 0,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Delo spada na področje »Svetovalno in socialno delo«"
-    },
-    {
-     "kind": "fit",
-     "text": "Zahtevane izkušnje (2 leti) ustrezajo tvojemu profilu"
-    },
-    {
-     "kind": "warn",
-     "text": "Naziv nakazuje vodstveno ali višjo pozicijo"
-    },
-    {
-     "kind": "fit",
-     "text": "Ljubljana z okolico"
-    }
-   ],
-   "sources": [
-    {
-     "source": "zrsz",
-     "label": "Zavod RS za zaposlovanje",
-     "url": "https://www.ess.gov.si/iskalci-zaposlitve/iskanje-zaposlitve/iskanje-dela/?idp=3509018/#/pdm/3509018"
-    }
-   ],
-   "firstSeenAt": "2026-12-24T17:00:30.681Z"
-  },
-  {
-   "id": "f0459c9635ee3857",
-   "ids": [
-    "f0459c9635ee3857"
-   ],
-   "title": "Education Practitioner - Learning & Assessment Specialist",
-   "company": "micro1",
-   "location": "Worldwide",
-   "locationClass": "remote",
-   "workMode": "remote",
-   "employmentType": "unknown",
-   "postedAt": "2026-12-14",
-   "deadline": null,
-   "experience": "Mid-level",
-   "minYears": null,
-   "seniority": "unknown",
-   "salary": null,
-   "area": "digital",
-   "areas": [
-    "digital"
-   ],
-   "score": 49,
-   "parts": {
-    "relevance": 10,
-    "experience": 3,
-    "workMode": 15,
-    "level": 10,
-    "location": 9,
-    "organisation": 2,
-    "penalty": 0
-   },
-   "reasons": [
-    {
-     "kind": "fit",
-     "text": "Vsebina dela se navezuje na področje »Digitalno izobraževanje in EdTech«"
-    },
-    {
-     "kind": "fit",
-     "text": "Delo na daljavo"
-    },
-    {
-     "kind": "fit",
-     "text": "Odprto za kandidate iz Slovenije"
-    },
-    {
-     "kind": "fit",
-     "text": "Tematika: digitalizacija izobraževanja"
-    }
-   ],
-   "sources": [
-    {
-     "source": "himalayas",
-     "label": "Himalayas",
-     "url": "https://himalayas.app/companies/micro1/jobs/education-practitioner-learning-assessment-specialist?utm_source=api"
-    }
-   ],
-   "firstSeenAt": "2026-11-24T18:30:36.237Z"
   },
   {
    "id": "900083b6fbf30d6d",
